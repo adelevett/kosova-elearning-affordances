@@ -74,8 +74,9 @@ def main() -> None:
 
     data_dir = DOCS / "assets" / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(ROOT / "data" / "dataset-en.json", data_dir / "dataset-en.json")
-    print("wrote", (data_dir / "dataset-en.json").relative_to(ROOT))
+    for name in ("dataset-en.json", "remediation-steps-en.json"):
+        shutil.copyfile(ROOT / "data" / name, data_dir / name)
+        print("wrote", (data_dir / name).relative_to(ROOT))
 
 
 if __name__ == "__main__":

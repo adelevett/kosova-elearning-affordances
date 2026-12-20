@@ -99,6 +99,20 @@
   function responsible(r) { return RESPONSIBLE[r] || r; }
 
   // Report body shared by the on-page preview and the downloaded file.
+  var STEPS = null; // remediation-steps-en.json, loaded alongside the dataset
+
+  function stepsHtml(g) {
+    var s = STEPS && STEPS.groups[String(g.group_no)];
+    if (!s) return "";
+    var links = s.criteria.map(function (c) {
+      var u = STEPS.understanding_urls[c];
+      return u ? '<a href="' + esc(u) + '">' + esc(c) + "</a>" : esc(c);
+    }).join(", ");
+    return '<p><strong>Remediation steps</strong> <span class="rep-muted">(added for this web edition, based on W3C guidance)</span><strong>:</strong></p>' +
+      '<ol class="rep-steps">' + s.steps.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ol>" +
+      '<p class="rep-muted">W3C Understanding WCAG 2.2: ' + links + "</p>";
+  }
+
   function reportHtml(items, name, url, when) {
     var byResp = {};
     items.forEach(function (g) { var r = responsible(g.responsibility); byResp[r] = (byResp[r] || 0) + 1; });
@@ -121,9 +135,14 @@
           "<p><strong>WCAG 2.2 testable criteria:</strong> " + esc(g.criteria.join("; ")) + "</p>" +
           "<p><strong>Recommendation (proxy affordance):</strong> " + esc(g.proxy_affordance) +
           " <span class=\"rep-muted\">(" + esc(g.proxy_class) + ")</span></p>" +
+          stepsHtml(g) +
           "<p><strong>Responsible:</strong> " + esc(responsible(g.responsibility)) + "</p></div>";
       });
     });
+    if (STEPS && items.length) {
+      html += '<p class="rep-muted">The proxy affordances come from the dataset of Kosova (2026). The numbered remediation steps are not part of that paper: ' +
+        "they were written for this web edition from W3C, <em>Understanding WCAG 2.2</em> (https://www.w3.org/WAI/WCAG22/Understanding/).</p>";
+    }
     html += '<p class="rep-muted">Recommendations are based on the WCAG 2.2 standard and on Kosova, Y. A. (2026), ' +
       "<em>Analysis of Digital Accessibility in E-Learning Using the Concepts of Psychological Field and Affordances</em>, " +
       "Open Education 30(4), 52–69, DOI 10.21686/1818-4243-2026-5-52-69 (CC BY 4.0).</p>";
@@ -134,7 +153,7 @@
     ".rep-title{margin-top:0}.rep-box{background:#f1f5f9;border-radius:8px;padding:.25rem 1rem;margin-bottom:1rem}" +
     ".rep-class{border-bottom:2px solid #334155;padding-bottom:.25rem;margin-top:1.5rem}" +
     ".rep-item{border:1px solid #cbd5e1;border-radius:8px;padding:.25rem 1rem;margin-bottom:.75rem;background:#f8fafc}" +
-    ".rep-issue{font-weight:700}.rep-muted{color:#475569;font-size:.9em}a{color:#1d4ed8;overflow-wrap:anywhere}";
+    ".rep-issue{font-weight:700}.rep-muted{color:#475569;font-size:.9em}.rep-steps{margin:.25rem 0 .75rem;padding-left:1.5rem}a{color:#1d4ed8;overflow-wrap:anywhere}";
 
   function initChecklist(data) {
     var box = $("checklist");
@@ -199,8 +218,13 @@
   }
 
   if (!datasetUrl) return;
+  var stepsUrl = script.getAttribute("data-steps");
+  var stepsReady = stepsUrl
+    ? fetch(stepsUrl).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+    : Promise.resolve(null);
   fetch(datasetUrl)
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (data) { return stepsReady.then(function (s) { STEPS = s; return data; }); })
     .then(function (data) {
       if ($("ds-list")) initDataset(data);
       if ($("grp-list")) initGroups(data);
