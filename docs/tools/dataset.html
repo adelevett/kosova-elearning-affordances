@@ -1,0 +1,61 @@
+---
+layout: default
+title: WCAG 2.2 dataset explorer
+parent: Interactive tools
+nav_order: 1
+---
+<h1>WCAG 2.2 dataset explorer</h1>
+<p>The actual, defective and proxy affordances for each testable WCAG 2.2 criterion, from the dataset accompanying Kosova (2026).</p>
+
+<form class="tool-filters" id="ds-form" onsubmit="return false">
+  <label>Keyword
+    <input type="search" id="ds-q" placeholder="e.g. keyboard, 2.4.7, contrast">
+  </label>
+  <label>Rows
+    <select id="ds-type">
+      <option value="Criterion" selected>Criteria only (95)</option>
+      <option value="">All rows (112)</option>
+      <option value="Principle">Principles (4)</option>
+      <option value="Guideline">Guidelines (13)</option>
+    </select>
+  </label>
+  <label>WCAG level
+    <select id="ds-level">
+      <option value="">All levels</option>
+      <option value="A">A</option>
+      <option value="AA">AA</option>
+      <option value="AAA">AAA</option>
+    </select>
+  </label>
+  <label>Actual class
+    <select id="ds-act">
+      <option value="">All</option>
+      <option>Perceivable</option>
+      <option>Operable</option>
+      <option>Understandable</option>
+      <option>Robust</option>
+    </select>
+  </label>
+  <label>Defective class
+    <select id="ds-def">
+      <option value="">All</option>
+      <option>Hidden</option>
+      <option>False</option>
+      <option>Unsuccessful</option>
+      <option>Phantom</option>
+    </select>
+  </label>
+  <label>Proxy class
+    <select id="ds-proxy">
+      <option value="">All</option>
+      <option>Addition of alternatives</option>
+      <option>Correction of programmatic semantics</option>
+      <option>Revision of educational content</option>
+      <option>Correction of visual layout</option>
+    </select>
+  </label>
+</form>
+<p class="tool-count" id="ds-count" aria-live="polite">Loading…</p>
+<div class="tool-cards" id="ds-list"></div>
+
+<script src="{{ '/assets/js/tools.js' | relative_url }}" data-dataset="{{ '/assets/data/dataset-en.json' | relative_url }}"></script>

@@ -18,12 +18,21 @@ kosova-elearning-affordances/
 ├── README.md                              # Project overview, attribution, and usage
 ├── LICENSE                                # CC BY 4.0 license text & attribution
 ├── CITATION.cff                           # Machine-readable citation metadata
-├── docs/
-│   └── index.html                         # Searchable, navigable GitHub Pages site
+├── docs/                                  # GitHub Pages site (Jekyll + Just the Docs theme)
+│   ├── _config.yml                        # Site settings and theme
+│   ├── index.md                           # Home page
+│   ├── papers/                            # Generated from source/ by scripts/build_site.py
+│   ├── tools/                             # Dataset explorer, field groups, checklist
+│   └── assets/                            # Figures, tool script, copy of the JSON dataset
+├── scripts/
+│   └── build_site.py                      # Copies source/ and data/ into docs/
 ├── source/
 │   ├── paper-en.md                        # Full English translation of the paper
 │   ├── appendix-a-en.md                   # Appendix A: 38 affordance groups table
-│   └── appendix-b-en.md                   # Appendix B: 38-item assessment checklist
+│   ├── appendix-b-en.md                   # Appendix B: 38-item assessment checklist
+│   ├── kosova-galustyan-2025-integral-model-en.md        # Kosova & Galustyan (2025), CC BY 4.0
+│   ├── kosova-2023-case-method-en.md                     # Kosova (2023), CC BY 4.0
+│   └── kosova-redkokosh-2022-competences-methodology-en.md  # Kosova & Redkokosh (2022), CC BY-NC 4.0
 ├── data/
 │   ├── affordances-en.csv                 # Sheet 1: 4 principles, 13 guidelines, 95 affordances
 │   ├── psychological-field-en.csv         # Sheet 2: 38 groups & Lewin field structures
@@ -37,14 +46,23 @@ kosova-elearning-affordances/
 
 ## GitHub Pages Web Edition
 
-The static, zero-dependency web application in `docs/index.html` provides:
-- **Global full-text search** across the translated paper, all 95 WCAG 2.2 affordance mappings, all 38 psychological field groups, and the 38-item checklist.
-- **Navigable paper reader** with sticky section navigation and accessible English SVG diagrams (Figures 1–3).
-- **Interactive Dataset Explorer** with filters by WCAG 2.2 principle, conformance level (`A` / `AA` / `AAA`), defective affordance class (`Hidden`, `False`, `Unsuccessful`, `Phantom`), and proxy affordance class.
-- **Psychological Field & Appendix A Explorer** comparing learner field dynamics (`P→B(O)→?G` vs. `P→A/C/S/V, O→G`).
-- **Interactive Appendix B Checklist** with live scoring by affordance class and printable/exportable HTML report generation.
+The site in `docs/` uses [Jekyll](https://jekyllrb.com/) with the [Just the Docs](https://just-the-docs.com/) theme, which GitHub Pages builds by itself. It provides:
+- **Every translation as a readable page**, with a menu and full-text search that work on phones.
+- **WCAG 2.2 dataset explorer** with filters by level and by actual, defective and proxy affordance class.
+- **Psychological field groups** (Appendix A) with the learner's field before and after remediation.
+- **Interactive Appendix B checklist** with live counts and a downloadable HTML report.
 
-To serve via GitHub Pages, enable **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `/docs`**.
+To publish, keep **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `/docs`**.
+
+To update the site after editing a file in `source/` or `data/dataset-en.json`, run `python3 scripts/build_site.py` and commit the changes in `docs/`. To preview locally, run `bundle install && bundle exec jekyll serve` inside `docs/`.
+
+## Additional Translations
+
+| Translation | Original | Licence |
+|:--|:--|:--|
+| `source/kosova-galustyan-2025-integral-model-en.md` | Kosova, Ye. A., & Galustyan, O. V. (2025). *Tomsk State University Journal*, 510, 169–182. [10.17223/15617793/510/18](https://doi.org/10.17223/15617793/510/18) | CC BY 4.0 |
+| `source/kosova-2023-case-method-en.md` | Kosova, Ye. A. (2023). *Informatics and Education*, 38(1), 33–44. [10.32517/0234-0453-2023-38-1-33-44](https://doi.org/10.32517/0234-0453-2023-38-1-33-44) | CC BY 4.0 |
+| `source/kosova-redkokosh-2022-competences-methodology-en.md` | Kosova, Y. A., & Redkokosh, K. I. (2022). *RUDN Journal of Psychology and Pedagogics*, 19(3), 488–509. [10.22363/2313-1683-2022-19-3-488-509](https://doi.org/10.22363/2313-1683-2022-19-3-488-509) | **CC BY-NC 4.0** (non-commercial use only) |
 
 ## License & Changes Made
 

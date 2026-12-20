@@ -100,6 +100,10 @@ The learner's psychological field is structured by digital educational content, 
 
 From a WCAG 2.2 perspective, this means all testable criteria are met, and their corresponding affordances form a system ensuring that electronic educational content is perceivable, operable, understandable, and robust. **Figure 1** illustrates the systematization of actual e-learning affordances across WCAG 2.2 main principles and guidelines.
 
+[![Figure 1. Systematization of actual e-learning affordances: the four WCAG 2.2 main principles (Perceivable, Operable, Understandable, Robust) connected to the 13 guidelines and their actual affordances](../docs/assets/figures/figure-1.svg)](../docs/assets/figures/figure-1.svg)
+
+*Figure 1. Systematization of actual e-learning affordances according to WCAG 2.2 main (central blocks) and guiding (peripheral blocks) principles.*
+
 Each actual affordance corresponding to a WCAG 2.2 guideline is further specified through one or more criterion-level actual affordances. For example, the actual affordance *"ability/opportunity to operate all interface elements using a keyboard"* (Guideline **2.1 Keyboard Accessible**) implies the presence in the learner's psychological field of the following criterion-level actual affordances:
 - *"ability/opportunity to operate all functions using a keyboard alone"* (criteria **2.1.1 Keyboard** and **2.1.3 Keyboard (No Exception)**);
 - *"ability/opportunity to move freely through the interface via keyboard without getting trapped on individual elements"* (criterion **2.1.2 No Keyboard Trap**);
@@ -141,6 +145,10 @@ As shown in **Figure 2**, the WCAG 2.2 checklist is primarily geared toward iden
 ### 2. Structure of the Learner's Psychological Field
 
 Variants of the learner's psychological field structure in the presence of actual, defective, and proxy affordances are depicted in **Figure 3**.
+
+[![Figure 3. Variants of the learner's psychological field: (a) ideal, (b) defective, (c) corrected using proxy affordances](../docs/assets/figures/figure-3.svg)](../docs/assets/figures/figure-3.svg)
+
+*Figure 3. Variants of the structure of the learner's psychological field: (a) ideal, (b) defective, and (c) corrected using proxy affordances.*
 
 An individual's psychological field in e-learning admits three basic structural variants:
 - **(a) Ideal field:** All affordances are actual (perceivable and actionable); the force vector *f(P→G)* is uninterrupted, and the educational goal is reached.

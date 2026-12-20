@@ -1,0 +1,33 @@
+---
+layout: default
+title: Accessibility checklist
+parent: Interactive tools
+nav_order: 3
+---
+<h1>Accessibility checklist</h1>
+<p>The 38-item checklist from Appendix B of Kosova (2026). Tick each problem you find in an electronic educational resource. Nothing you enter leaves your browser; the report downloads as an HTML file.</p>
+
+<form class="tool-filters" onsubmit="return false">
+  <label>Resource name
+    <input type="text" id="chk-name" placeholder="e.g. Intro to Data Science course">
+  </label>
+  <label>Resource URL
+    <input type="url" id="chk-url" placeholder="https://example.edu/course">
+  </label>
+</form>
+<p class="tool-actions">
+  <button type="button" class="btn btn-primary" id="chk-export">Download report</button>
+  <button type="button" class="btn" id="chk-reset">Clear all</button>
+</p>
+
+<div class="tool-stats" aria-live="polite">
+  <div><span id="st-total">0</span> of 38 selected</div>
+  <div><span id="st-Hidden">0</span> hidden</div>
+  <div><span id="st-False">0</span> false</div>
+  <div><span id="st-Unsuccessful">0</span> unsuccessful</div>
+  <div><span id="st-Phantom">0</span> phantom</div>
+</div>
+
+<div id="checklist">Loading…</div>
+
+<script src="{{ '/assets/js/tools.js' | relative_url }}" data-dataset="{{ '/assets/data/dataset-en.json' | relative_url }}"></script>
