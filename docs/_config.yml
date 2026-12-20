@@ -1,0 +1,36 @@
+title: Kosova — E-Learning Digital Accessibility (English)
+description: >-
+  English translations of Yekaterina A. Kosova's papers on digital accessibility
+  in e-learning, with the WCAG 2.2 affordance dataset and an interactive checklist.
+url: https://adelevett.github.io
+baseurl: /kosova-elearning-affordances
+
+# Just the Docs theme, built by GitHub Pages itself (no Actions needed).
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins:
+  - jekyll-remote-theme
+
+color_scheme: light
+search_enabled: true
+search:
+  heading_level: 3
+  previews: 3
+  preview_words_before: 5
+  preview_words_after: 10
+  rel_url: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+aux_links:
+  "Source on GitHub":
+    - "https://github.com/adelevett/kosova-elearning-affordances"
+aux_links_new_tab: true
+footer_content: >-
+  English translations of works by Yekaterina A. Kosova and co-authors. Each paper's
+  own licence is stated at its top: CC BY 4.0, except Kosova &amp; Redkokosh (2022),
+  which is CC BY-NC 4.0.
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor

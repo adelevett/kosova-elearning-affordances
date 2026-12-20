@@ -1,0 +1,53 @@
+---
+layout: default
+title: Psychological field groups
+parent: Interactive tools
+nav_order: 2
+---
+<h1>Psychological field groups</h1>
+<p>The 38 affordance groups from Appendix A of Kosova (2026), with the learner's psychological field when the defect is present and after remediation.</p>
+
+<details class="tool-legend">
+  <summary>Notation</summary>
+  <ul>
+    <li><strong>P</strong>: learner (subject); <strong>O</strong>: object; <strong>B</strong>: barrier; <strong>G</strong>: goal; <strong>f(P→G)</strong>: force vector</li>
+    <li><strong>A</strong>: addition of alternatives; <strong>C</strong>: revision of educational content; <strong>S</strong>: correction of programmatic semantics; <strong>V</strong>: correction of visual layout</li>
+  </ul>
+</details>
+
+<form class="tool-filters" onsubmit="return false">
+  <label>Keyword
+    <input type="search" id="grp-q" placeholder="criteria, barriers, substitute actions">
+  </label>
+  <label>Actual class
+    <select id="grp-act">
+      <option value="">All</option>
+      <option value="Perceivable">Perceivable (15)</option>
+      <option value="Operable">Operable (13)</option>
+      <option value="Understandable">Understandable (8)</option>
+      <option value="Robust">Robust (2)</option>
+    </select>
+  </label>
+  <label>Defective class
+    <select id="grp-def">
+      <option value="">All</option>
+      <option value="Hidden">Hidden (10)</option>
+      <option value="False">False (8)</option>
+      <option value="Unsuccessful">Unsuccessful (17)</option>
+      <option value="Phantom">Phantom (3)</option>
+    </select>
+  </label>
+  <label>Proxy class
+    <select id="grp-proxy">
+      <option value="">All</option>
+      <option value="Addition of alternatives">Addition of alternatives (11)</option>
+      <option value="Correction of programmatic semantics">Correction of programmatic semantics (13)</option>
+      <option value="Revision of educational content">Revision of educational content (11)</option>
+      <option value="Correction of visual layout">Correction of visual layout (3)</option>
+    </select>
+  </label>
+</form>
+<p class="tool-count" id="grp-count" aria-live="polite">Loading…</p>
+<div class="tool-cards" id="grp-list"></div>
+
+<script src="{{ '/assets/js/tools.js' | relative_url }}" data-dataset="{{ '/assets/data/dataset-en.json' | relative_url }}"></script>

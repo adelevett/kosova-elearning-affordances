@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 820 430" width="820" height="430" role="img" aria-labelledby="fig1-title fig1-desc" xmlns="http://www.w3.org/2000/svg">
+    <title id="fig1-title">Figure 1. Systematization of actual e-learning affordances according to WCAG 2.2 main and guiding principles</title>
+    <desc id="fig1-desc">Four central WCAG 2.2 main principles (Perceivable, Operable, Understandable, Robust) connected to 13 peripheral guiding principles with their corresponding actual e-learning affordances.</desc>
+    <rect x="0" y="0" width="820" height="430" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <!-- Central Principles -->
+    <g font-family="system-ui, sans-serif" text-anchor="middle">
+      <rect x="305" y="18" width="210" height="74" rx="8" fill="#1e3a8a"/>
+      <text x="410" y="42" fill="#ffffff" font-size="13" font-weight="700">1. Perceivable</text>
+      <text x="410" y="60" fill="#dbeafe" font-size="10.5">Perceive all e-learning information</text>
+      <text x="410" y="74" fill="#dbeafe" font-size="10.5">regardless of sensory channel</text>
+
+      <rect x="305" y="114" width="210" height="78" rx="8" fill="#0f766e"/>
+      <text x="410" y="138" fill="#ffffff" font-size="13" font-weight="700">2. Operable</text>
+      <text x="410" y="156" fill="#ccfbf1" font-size="10.5">Control interface &amp; navigation via</text>
+      <text x="410" y="170" fill="#ccfbf1" font-size="10.5">accessible input methods</text>
+
+      <rect x="305" y="216" width="210" height="74" rx="8" fill="#7c2d12"/>
+      <text x="410" y="240" fill="#ffffff" font-size="13" font-weight="700">3. Understandable</text>
+      <text x="410" y="258" fill="#ffedd5" font-size="10.5">Understand interface &amp;</text>
+      <text x="410" y="272" fill="#ffedd5" font-size="10.5">educational content</text>
+
+      <rect x="305" y="314" width="210" height="74" rx="8" fill="#4c1d95"/>
+      <text x="410" y="338" fill="#ffffff" font-size="13" font-weight="700">4. Robust</text>
+      <text x="410" y="356" fill="#ede9fe" font-size="10.5">Use interface reliably with</text>
+      <text x="410" y="370" fill="#ede9fe" font-size="10.5">assistive technologies</text>
+    </g>
+    <!-- Connectors -->
+    <g stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3">
+      <line x1="265" y1="36" x2="305" y2="46"/>
+      <line x1="265" y1="78" x2="305" y2="66"/>
+      <line x1="515" y1="46" x2="555" y2="36"/>
+      <line x1="515" y1="66" x2="555" y2="78"/>
+      <line x1="265" y1="136" x2="305" y2="146"/>
+      <line x1="265" y1="178" x2="305" y2="168"/>
+      <line x1="515" y1="136" x2="555" y2="128"/>
+      <line x1="515" y1="154" x2="555" y2="168"/>
+      <line x1="515" y1="174" x2="555" y2="208"/>
+      <line x1="265" y1="236" x2="305" y2="246"/>
+      <line x1="265" y1="280" x2="305" y2="268"/>
+      <line x1="515" y1="256" x2="555" y2="266"/>
+      <line x1="265" y1="350" x2="305" y2="350"/>
+    </g>
+    <!-- Left Guidelines -->
+    <g font-family="system-ui, sans-serif" font-size="10.5" fill="#0f172a">
+      <rect x="18" y="16" width="247" height="36" rx="6" fill="#ffffff" stroke="#93c5fd"/>
+      <text x="28" y="32" font-weight="700">1.1 Text Alternatives</text>
+      <text x="28" y="45" fill="#475569" font-size="9.5">Perceive static non-text via text alt</text>
+
+      <rect x="18" y="60" width="247" height="36" rx="6" fill="#ffffff" stroke="#93c5fd"/>
+      <text x="28" y="76" font-weight="700">1.2 Time-based Media</text>
+      <text x="28" y="89" fill="#475569" font-size="9.5">Perceive AV via alternative channels</text>
+
+      <rect x="18" y="116" width="247" height="36" rx="6" fill="#ffffff" stroke="#5eead4"/>
+      <text x="28" y="132" font-weight="700">2.1 Keyboard Accessible</text>
+      <text x="28" y="145" fill="#475569" font-size="9.5">Operate all controls via keyboard</text>
+
+      <rect x="18" y="160" width="247" height="36" rx="6" fill="#ffffff" stroke="#5eead4"/>
+      <text x="28" y="176" font-weight="700">2.2 Enough Time</text>
+      <text x="28" y="189" fill="#475569" font-size="9.5">Act at comfortable pace, no limits</text>
+
+      <rect x="18" y="218" width="247" height="36" rx="6" fill="#ffffff" stroke="#fdba74"/>
+      <text x="28" y="234" font-weight="700">3.1 Readable</text>
+      <text x="28" y="247" fill="#475569" font-size="9.5">Declared language &amp; explanations</text>
+
+      <rect x="18" y="262" width="247" height="36" rx="6" fill="#ffffff" stroke="#fdba74"/>
+      <text x="28" y="278" font-weight="700">3.2 Predictable</text>
+      <text x="28" y="291" fill="#475569" font-size="9.5">Consistent, no unexpected changes</text>
+
+      <rect x="18" y="330" width="247" height="40" rx="6" fill="#ffffff" stroke="#c4b5fd"/>
+      <text x="28" y="347" font-weight="700">4.1 Compatible</text>
+      <text x="28" y="361" fill="#475569" font-size="9.5">Use interface via assistive tech</text>
+    </g>
+    <!-- Right Guidelines -->
+    <g font-family="system-ui, sans-serif" font-size="10.5" fill="#0f172a">
+      <rect x="555" y="16" width="247" height="36" rx="6" fill="#ffffff" stroke="#93c5fd"/>
+      <text x="565" y="32" font-weight="700">1.3 Adaptable</text>
+      <text x="565" y="45" fill="#475569" font-size="9.5">Structure &amp; sequence across formats</text>
+
+      <rect x="555" y="60" width="247" height="36" rx="6" fill="#ffffff" stroke="#93c5fd"/>
+      <text x="565" y="76" font-weight="700">1.4 Distinguishable</text>
+      <text x="565" y="89" fill="#475569" font-size="9.5">Contrast, flexible layout &amp; cues</text>
+
+      <rect x="555" y="110" width="247" height="34" rx="6" fill="#ffffff" stroke="#5eead4"/>
+      <text x="565" y="125" font-weight="700">2.3 Seizures &amp; Physical</text>
+      <text x="565" y="138" fill="#475569" font-size="9.5">Safe visuals without flash risk</text>
+
+      <rect x="555" y="150" width="247" height="34" rx="6" fill="#ffffff" stroke="#5eead4"/>
+      <text x="565" y="165" font-weight="700">2.4 Navigable</text>
+      <text x="565" y="178" fill="#475569" font-size="9.5">Orient, navigate, clear links &amp; focus</text>
+
+      <rect x="555" y="190" width="247" height="34" rx="6" fill="#ffffff" stroke="#5eead4"/>
+      <text x="565" y="205" font-weight="700">2.5 Input Modalities</text>
+      <text x="565" y="218" fill="#475569" font-size="9.5">Accessible input &amp; action control</text>
+
+      <rect x="555" y="246" width="247" height="40" rx="6" fill="#ffffff" stroke="#fdba74"/>
+      <text x="565" y="263" font-weight="700">3.3 Input Assistance</text>
+      <text x="565" y="277" fill="#475569" font-size="9.5">Enter data, fix &amp; prevent errors</text>
+    </g>
+    <text x="410" y="414" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#475569">Adapted from Kosova (2026), Fig. 1 — CC BY 4.0</text>
+  </svg>
