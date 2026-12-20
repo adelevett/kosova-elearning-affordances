@@ -62,6 +62,10 @@ def main() -> None:
         # Figures live in docs/assets; source files point there from source/.
         text = text.replace("../docs/assets/", "../assets/")
         text = hard_breaks_in_blockquotes(text)
+        if src == "paper-en.md":
+            marker = "*Recommendations are based on the WCAG 2.2 standard.*\n\n</details>\n"
+            if marker in text:
+                text = text.replace(marker, marker + "\n{: .note }\nYou can use a web version of this tool on this site: the [accessibility report tool](../tools/checklist.html) builds the same report in your browser.\n", 1)
         if src == "appendix-a-en.md":
             text = text.replace("\n| No. |", "\n{: .note }\nOn a phone, this table scrolls sideways. The [psychological field groups](../tools/field-groups.html) tool shows the same 38 groups as cards.\n\n| No. |", 1)
         page = HEADER.format(title=title.replace('"', '\\"'), order=order, src=src) + text
@@ -70,8 +74,9 @@ def main() -> None:
 
     data_dir = DOCS / "assets" / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(ROOT / "data" / "dataset-en.json", data_dir / "dataset-en.json")
-    print("wrote", (data_dir / "dataset-en.json").relative_to(ROOT))
+    for name in ("dataset-en.json", "remediation-steps-en.json"):
+        shutil.copyfile(ROOT / "data" / name, data_dir / name)
+        print("wrote", (data_dir / name).relative_to(ROOT))
 
 
 if __name__ == "__main__":

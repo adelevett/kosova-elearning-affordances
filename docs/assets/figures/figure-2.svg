@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 820 480" width="820" height="480" role="img" aria-labelledby="fig2-title fig2-desc" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">
+<title id="fig2-title">Figure 2. Distribution of WCAG 2.2 guidelines and testable criteria by defective affordance class</title>
+<desc id="fig2-desc">Stacked horizontal bars, one per WCAG 2.2 guideline, showing how many testable criteria fall into the hidden, false, phantom and unsuccessful defective affordance classes. 1.1 Text Alternatives: hidden 1, false 1; 1.2 Time-based Media: hidden 9; 1.3 Adaptable: hidden 1, false 1, unsuccessful 5; 1.4 Distinguishable: hidden 6, false 1, unsuccessful 7; 2.1 Keyboard Accessible: phantom 1, unsuccessful 3; 2.2 Enough Time: false 1, unsuccessful 6; 2.3 Seizures and Physical Reactions: unsuccessful 3; 2.4 Navigable: hidden 6, false 2, unsuccessful 7; 2.5 Input Modalities: phantom 1, unsuccessful 7; 3.1 Readable: unsuccessful 6; 3.2 Predictable: phantom 3, unsuccessful 3; 3.3 Input Assistance: false 4, unsuccessful 6; 4.1 Compatible: hidden 3, false 1.</desc>
+<rect x="0" y="0" width="820" height="480" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="300" y1="14" x2="300" y2="410" stroke="#e2e8f0"/>
+<text x="300" y="426" font-size="12" text-anchor="middle" fill="#475569">0</text>
+<line x1="410" y1="14" x2="410" y2="410" stroke="#e2e8f0"/>
+<text x="410" y="426" font-size="12" text-anchor="middle" fill="#475569">5</text>
+<line x1="520" y1="14" x2="520" y2="410" stroke="#e2e8f0"/>
+<text x="520" y="426" font-size="12" text-anchor="middle" fill="#475569">10</text>
+<line x1="630" y1="14" x2="630" y2="410" stroke="#e2e8f0"/>
+<text x="630" y="426" font-size="12" text-anchor="middle" fill="#475569">15</text>
+<line x1="740" y1="14" x2="740" y2="410" stroke="#e2e8f0"/>
+<text x="740" y="426" font-size="12" text-anchor="middle" fill="#475569">20</text>
+<text x="520" y="444" font-size="12" text-anchor="middle" fill="#334155">Number of WCAG 2.2 testable criteria, N</text>
+<text x="290" y="34.4" font-size="13" text-anchor="end" fill="#0f172a">1.1 Text Alternatives</text>
+<rect x="300" y="20" width="22" height="20" fill="#b45309"><title>Hidden: 1</title></rect>
+<text x="311.0" y="34.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="322" y="20" width="22" height="20" fill="#dc2626"><title>False: 1</title></rect>
+<text x="333.0" y="34.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="350" y="34.4" font-size="12" fill="#475569">2</text>
+<text x="290" y="64.4" font-size="13" text-anchor="end" fill="#0f172a">1.2 Time-based Media</text>
+<rect x="300" y="50" width="198" height="20" fill="#b45309"><title>Hidden: 9</title></rect>
+<text x="399.0" y="64.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">9</text>
+<text x="504" y="64.4" font-size="12" fill="#475569">9</text>
+<text x="290" y="94.4" font-size="13" text-anchor="end" fill="#0f172a">1.3 Adaptable</text>
+<rect x="300" y="80" width="22" height="20" fill="#b45309"><title>Hidden: 1</title></rect>
+<text x="311.0" y="94.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="322" y="80" width="22" height="20" fill="#dc2626"><title>False: 1</title></rect>
+<text x="333.0" y="94.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="344" y="80" width="110" height="20" fill="#4f46e5"><title>Unsuccessful: 5</title></rect>
+<text x="399.0" y="94.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">5</text>
+<text x="460" y="94.4" font-size="12" fill="#475569">7</text>
+<text x="290" y="124.4" font-size="13" text-anchor="end" fill="#0f172a">1.4 Distinguishable</text>
+<rect x="300" y="110" width="132" height="20" fill="#b45309"><title>Hidden: 6</title></rect>
+<text x="366.0" y="124.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">6</text>
+<rect x="432" y="110" width="22" height="20" fill="#dc2626"><title>False: 1</title></rect>
+<text x="443.0" y="124.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="454" y="110" width="154" height="20" fill="#4f46e5"><title>Unsuccessful: 7</title></rect>
+<text x="531.0" y="124.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">7</text>
+<text x="614" y="124.4" font-size="12" fill="#475569">14</text>
+<text x="290" y="154.4" font-size="13" text-anchor="end" fill="#0f172a">2.1 Keyboard Accessible</text>
+<rect x="300" y="140" width="22" height="20" fill="#7c3aed"><title>Phantom: 1</title></rect>
+<text x="311.0" y="154.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="322" y="140" width="66" height="20" fill="#4f46e5"><title>Unsuccessful: 3</title></rect>
+<text x="355.0" y="154.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="394" y="154.4" font-size="12" fill="#475569">4</text>
+<text x="290" y="184.4" font-size="13" text-anchor="end" fill="#0f172a">2.2 Enough Time</text>
+<rect x="300" y="170" width="22" height="20" fill="#dc2626"><title>False: 1</title></rect>
+<text x="311.0" y="184.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="322" y="170" width="132" height="20" fill="#4f46e5"><title>Unsuccessful: 6</title></rect>
+<text x="388.0" y="184.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">6</text>
+<text x="460" y="184.4" font-size="12" fill="#475569">7</text>
+<text x="290" y="214.4" font-size="13" text-anchor="end" fill="#0f172a">2.3 Seizures and Physical Reactions</text>
+<rect x="300" y="200" width="66" height="20" fill="#4f46e5"><title>Unsuccessful: 3</title></rect>
+<text x="333.0" y="214.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="372" y="214.4" font-size="12" fill="#475569">3</text>
+<text x="290" y="244.4" font-size="13" text-anchor="end" fill="#0f172a">2.4 Navigable</text>
+<rect x="300" y="230" width="132" height="20" fill="#b45309"><title>Hidden: 6</title></rect>
+<text x="366.0" y="244.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">6</text>
+<rect x="432" y="230" width="44" height="20" fill="#dc2626"><title>False: 2</title></rect>
+<text x="454.0" y="244.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<rect x="476" y="230" width="154" height="20" fill="#4f46e5"><title>Unsuccessful: 7</title></rect>
+<text x="553.0" y="244.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">7</text>
+<text x="636" y="244.4" font-size="12" fill="#475569">15</text>
+<text x="290" y="274.4" font-size="13" text-anchor="end" fill="#0f172a">2.5 Input Modalities</text>
+<rect x="300" y="260" width="22" height="20" fill="#7c3aed"><title>Phantom: 1</title></rect>
+<text x="311.0" y="274.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="322" y="260" width="154" height="20" fill="#4f46e5"><title>Unsuccessful: 7</title></rect>
+<text x="399.0" y="274.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">7</text>
+<text x="482" y="274.4" font-size="12" fill="#475569">8</text>
+<text x="290" y="304.4" font-size="13" text-anchor="end" fill="#0f172a">3.1 Readable</text>
+<rect x="300" y="290" width="132" height="20" fill="#4f46e5"><title>Unsuccessful: 6</title></rect>
+<text x="366.0" y="304.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">6</text>
+<text x="438" y="304.4" font-size="12" fill="#475569">6</text>
+<text x="290" y="334.4" font-size="13" text-anchor="end" fill="#0f172a">3.2 Predictable</text>
+<rect x="300" y="320" width="66" height="20" fill="#7c3aed"><title>Phantom: 3</title></rect>
+<text x="333.0" y="334.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="366" y="320" width="66" height="20" fill="#4f46e5"><title>Unsuccessful: 3</title></rect>
+<text x="399.0" y="334.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="438" y="334.4" font-size="12" fill="#475569">6</text>
+<text x="290" y="364.4" font-size="13" text-anchor="end" fill="#0f172a">3.3 Input Assistance</text>
+<rect x="300" y="350" width="88" height="20" fill="#dc2626"><title>False: 4</title></rect>
+<text x="344.0" y="364.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<rect x="388" y="350" width="132" height="20" fill="#4f46e5"><title>Unsuccessful: 6</title></rect>
+<text x="454.0" y="364.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">6</text>
+<text x="526" y="364.4" font-size="12" fill="#475569">10</text>
+<text x="290" y="394.4" font-size="13" text-anchor="end" fill="#0f172a">4.1 Compatible</text>
+<rect x="300" y="380" width="66" height="20" fill="#b45309"><title>Hidden: 3</title></rect>
+<text x="333.0" y="394.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="366" y="380" width="22" height="20" fill="#dc2626"><title>False: 1</title></rect>
+<text x="377.0" y="394.4" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="394" y="394.4" font-size="12" fill="#475569">4</text>
+<rect x="40" y="455" width="14" height="14" fill="#b45309"/><text x="60" y="466" font-size="13" fill="#0f172a">Hidden affordances</text>
+<rect x="230" y="455" width="14" height="14" fill="#dc2626"/><text x="250" y="466" font-size="13" fill="#0f172a">False affordances</text>
+<rect x="420" y="455" width="14" height="14" fill="#7c3aed"/><text x="440" y="466" font-size="13" fill="#0f172a">Phantom affordances</text>
+<rect x="610" y="455" width="14" height="14" fill="#4f46e5"/><text x="630" y="466" font-size="13" fill="#0f172a">Unsuccessful affordances</text>
+</svg>

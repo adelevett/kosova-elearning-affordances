@@ -1,0 +1,553 @@
+{
+  "metadata": {
+    "title": "Remediation steps for the 38 checklist items (site addition)",
+    "note": "These numbered steps are NOT part of Kosova (2026) or its dataset. They were written for this site from W3C's Understanding WCAG 2.2 documents to give detailed steps like those shown in Figure 4 of the paper. The author's own recommendation for each item is the proxy affordance in dataset-en.json.",
+    "source": "W3C, Understanding WCAG 2.2 (Working Group Note), https://www.w3.org/WAI/WCAG22/Understanding/"
+  },
+  "understanding_urls": {
+    "1.1.1": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html",
+    "1.2.1": "https://www.w3.org/WAI/WCAG22/Understanding/audio-only-and-video-only-prerecorded.html",
+    "1.2.2": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html",
+    "1.2.3": "https://www.w3.org/WAI/WCAG22/Understanding/audio-description-or-media-alternative-prerecorded.html",
+    "1.2.4": "https://www.w3.org/WAI/WCAG22/Understanding/captions-live.html",
+    "1.2.5": "https://www.w3.org/WAI/WCAG22/Understanding/audio-description-prerecorded.html",
+    "1.2.6": "https://www.w3.org/WAI/WCAG22/Understanding/sign-language-prerecorded.html",
+    "1.2.7": "https://www.w3.org/WAI/WCAG22/Understanding/extended-audio-description-prerecorded.html",
+    "1.2.8": "https://www.w3.org/WAI/WCAG22/Understanding/media-alternative-prerecorded.html",
+    "1.2.9": "https://www.w3.org/WAI/WCAG22/Understanding/audio-only-live.html",
+    "1.3.1": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html",
+    "1.3.2": "https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html",
+    "1.3.3": "https://www.w3.org/WAI/WCAG22/Understanding/sensory-characteristics.html",
+    "1.3.4": "https://www.w3.org/WAI/WCAG22/Understanding/orientation.html",
+    "1.3.5": "https://www.w3.org/WAI/WCAG22/Understanding/identify-input-purpose.html",
+    "1.3.6": "https://www.w3.org/WAI/WCAG22/Understanding/identify-purpose.html",
+    "1.4.1": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+    "1.4.2": "https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html",
+    "1.4.3": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+    "1.4.4": "https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html",
+    "1.4.5": "https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html",
+    "1.4.6": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-enhanced.html",
+    "1.4.7": "https://www.w3.org/WAI/WCAG22/Understanding/low-or-no-background-audio.html",
+    "1.4.8": "https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html",
+    "1.4.9": "https://www.w3.org/WAI/WCAG22/Understanding/images-of-text-no-exception.html",
+    "1.4.10": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+    "1.4.11": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+    "1.4.12": "https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html",
+    "1.4.13": "https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html",
+    "2.1.1": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html",
+    "2.1.2": "https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html",
+    "2.1.3": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard-no-exception.html",
+    "2.1.4": "https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html",
+    "2.2.1": "https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html",
+    "2.2.2": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html",
+    "2.2.3": "https://www.w3.org/WAI/WCAG22/Understanding/no-timing.html",
+    "2.2.4": "https://www.w3.org/WAI/WCAG22/Understanding/interruptions.html",
+    "2.2.5": "https://www.w3.org/WAI/WCAG22/Understanding/re-authenticating.html",
+    "2.2.6": "https://www.w3.org/WAI/WCAG22/Understanding/timeouts.html",
+    "2.3.1": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html",
+    "2.3.2": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes.html",
+    "2.3.3": "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html",
+    "2.4.1": "https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html",
+    "2.4.2": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled.html",
+    "2.4.3": "https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html",
+    "2.4.4": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html",
+    "2.4.5": "https://www.w3.org/WAI/WCAG22/Understanding/multiple-ways.html",
+    "2.4.6": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html",
+    "2.4.7": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html",
+    "2.4.8": "https://www.w3.org/WAI/WCAG22/Understanding/location.html",
+    "2.4.9": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-link-only.html",
+    "2.4.10": "https://www.w3.org/WAI/WCAG22/Understanding/section-headings.html",
+    "2.4.11": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html",
+    "2.4.12": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-enhanced.html",
+    "2.4.13": "https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html",
+    "2.5.1": "https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures.html",
+    "2.5.2": "https://www.w3.org/WAI/WCAG22/Understanding/pointer-cancellation.html",
+    "2.5.3": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html",
+    "2.5.4": "https://www.w3.org/WAI/WCAG22/Understanding/motion-actuation.html",
+    "2.5.5": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-enhanced.html",
+    "2.5.6": "https://www.w3.org/WAI/WCAG22/Understanding/concurrent-input-mechanisms.html",
+    "2.5.7": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html",
+    "2.5.8": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+    "3.1.1": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-page.html",
+    "3.1.2": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html",
+    "3.1.3": "https://www.w3.org/WAI/WCAG22/Understanding/unusual-words.html",
+    "3.1.4": "https://www.w3.org/WAI/WCAG22/Understanding/abbreviations.html",
+    "3.1.5": "https://www.w3.org/WAI/WCAG22/Understanding/reading-level.html",
+    "3.1.6": "https://www.w3.org/WAI/WCAG22/Understanding/pronunciation.html",
+    "3.2.1": "https://www.w3.org/WAI/WCAG22/Understanding/on-focus.html",
+    "3.2.2": "https://www.w3.org/WAI/WCAG22/Understanding/on-input.html",
+    "3.2.3": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-navigation.html",
+    "3.2.4": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-identification.html",
+    "3.2.5": "https://www.w3.org/WAI/WCAG22/Understanding/change-on-request.html",
+    "3.2.6": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-help.html",
+    "3.3.1": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html",
+    "3.3.2": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html",
+    "3.3.3": "https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion.html",
+    "3.3.4": "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html",
+    "3.3.5": "https://www.w3.org/WAI/WCAG22/Understanding/help.html",
+    "3.3.6": "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-all.html",
+    "3.3.7": "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html",
+    "3.3.8": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html",
+    "3.3.9": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-enhanced.html",
+    "4.1.1": "https://www.w3.org/WAI/WCAG22/Understanding/parsing.html",
+    "4.1.2": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html",
+    "4.1.3": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html"
+  },
+  "groups": {
+    "1": {
+      "steps": [
+        "Give every meaningful image, icon and image button a short text alternative (alt text) that says what it shows or what it does.",
+        "For a button or link that contains only an image, describe the action (for example \"Download the syllabus\"), not the picture.",
+        "For charts, diagrams and other complex images, add a short alt text plus a longer description next to the image or on a linked page.",
+        "For controls and inputs, give each one an accessible name, for example with a visible label or aria-label."
+      ],
+      "criteria": [
+        "1.1.1"
+      ]
+    },
+    "2": {
+      "steps": [
+        "Check which videos show information that is not also said in the soundtrack, such as on-screen text, demonstrations or slides.",
+        "Add audio description that narrates that visual information during natural pauses; use extended audio description if the pauses are too short.",
+        "Or provide a full text alternative (a descriptive transcript) that covers both the speech and the important visual information.",
+        "Link the audio-described version or the text alternative right next to the video."
+      ],
+      "criteria": [
+        "1.2.3",
+        "1.2.5",
+        "1.2.7",
+        "1.2.8"
+      ]
+    },
+    "3": {
+      "steps": [
+        "Add synchronized captions to every prerecorded video with speech or meaningful sounds, and check that automatic captions are corrected.",
+        "Provide a text transcript for audio-only recordings such as podcasts and recorded lectures.",
+        "For live sessions (webinars, live lectures), provide live captions; for live audio-only content, provide a live text alternative such as real-time transcription.",
+        "Where the course serves sign-language users, add sign-language interpretation to prerecorded video."
+      ],
+      "criteria": [
+        "1.2.1",
+        "1.2.2",
+        "1.2.4",
+        "1.2.6",
+        "1.2.9"
+      ]
+    },
+    "4": {
+      "steps": [
+        "Find instructions that rely only on shape, size, position, color or sound, such as \"click the round button\" or \"see the box on the right\".",
+        "Add the element's visible text label or name to the instruction, for example \"select the Submit button (the round button at the bottom)\".",
+        "Make sure sound cues, such as a beep on a wrong answer, also have a visible text message."
+      ],
+      "criteria": [
+        "1.3.3"
+      ]
+    },
+    "5": {
+      "steps": [
+        "Find places where color alone shows meaning: required fields, correct and wrong answers, chart series, links in body text.",
+        "Add a second cue that does not depend on color: text, an icon with a text alternative, a pattern, or an underline for links.",
+        "Check the page in grayscale to confirm that no information is lost."
+      ],
+      "criteria": [
+        "1.4.1"
+      ]
+    },
+    "6": {
+      "steps": [
+        "Measure the contrast of text against its background with a contrast checker.",
+        "Make normal text at least 4.5:1 and large text (about 18 pt, or 14 pt bold) at least 3:1; for the enhanced level, 7:1 and 4.5:1.",
+        "Make icons, input borders, focus indicators and chart elements needed to understand the content at least 3:1 against adjacent colors.",
+        "Check text placed over images or gradients at its lowest-contrast point, and add a solid background behind it if needed."
+      ],
+      "criteria": [
+        "1.4.3",
+        "1.4.6",
+        "1.4.11"
+      ]
+    },
+    "7": {
+      "steps": [
+        "Replace images that contain text with real text, styled with CSS if a particular look is needed.",
+        "If the image of text must stay (for example a logo), give it alt text with the same words.",
+        "For long text images such as screenshots of code or scanned documents, add the full text below the image or as a separate accessible file; run OCR on scanned PDFs.",
+        "Do not use images to present meaningful blocks of text."
+      ],
+      "criteria": [
+        "1.4.5",
+        "1.4.9"
+      ]
+    },
+    "8": {
+      "steps": [
+        "Keep a clearly visible focus indicator on every interactive element; never remove the browser outline without a replacement.",
+        "Make the focus indicator at least as large as a 2 CSS pixel thick outline around the element, with at least 3:1 contrast between focused and unfocused states.",
+        "Make sure sticky headers, cookie banners, chat widgets and pop-ups do not hide the focused element, for example with scroll-padding.",
+        "Test by moving through the whole page with the Tab key."
+      ],
+      "criteria": [
+        "2.4.7",
+        "2.4.11",
+        "2.4.12",
+        "2.4.13"
+      ]
+    },
+    "9": {
+      "steps": [
+        "Rewrite links such as \"click here\", \"more\" or \"read more\" so the link text says where it goes, for example \"Week 3 reading list (PDF)\".",
+        "If several links on a page have the same text, make each one distinct, or make its purpose clear from its sentence or list item.",
+        "Mention the file type and size for downloads, and say when a link opens a new window."
+      ],
+      "criteria": [
+        "2.4.4",
+        "2.4.9"
+      ]
+    },
+    "10": {
+      "steps": [
+        "Use native HTML elements (button, a, input, select) wherever possible, since they come with the right name, role and state.",
+        "For custom widgets, add the matching ARIA role, an accessible name, and states such as aria-expanded, aria-checked or aria-selected, and keep them updated.",
+        "Announce status messages (\"Saved\", \"3 results found\", error counts) with role=\"status\" or role=\"alert\" without moving focus.",
+        "Test with a screen reader. Note that WCAG 2.2 marks 4.1.1 Parsing as obsolete; the remaining work is under 4.1.2 and 4.1.3."
+      ],
+      "criteria": [
+        "4.1.1",
+        "4.1.2",
+        "4.1.3"
+      ]
+    },
+    "11": {
+      "steps": [
+        "Give purely decorative images an empty alt attribute (alt=\"\") so screen readers skip them.",
+        "Use CSS backgrounds for decorative graphics where possible, or hide decorative icons with aria-hidden=\"true\".",
+        "Remove alt text such as \"image\", \"decoration\" or file names, which add noise without meaning."
+      ],
+      "criteria": [
+        "1.1.1"
+      ]
+    },
+    "12": {
+      "steps": [
+        "Order content in the code (DOM) in the same order it should be read and used.",
+        "Avoid reordering content visually with CSS positioning, flex or grid order when it changes the meaning.",
+        "Check that tab order and screen reader reading order follow the visual order, for example by reading the page with styles turned off."
+      ],
+      "criteria": [
+        "1.3.2"
+      ]
+    },
+    "13": {
+      "steps": [
+        "Do not rely on color names in instructions such as \"click the green button\"; name the element by its text.",
+        "Add text or icon labels to color-coded states such as correct/incorrect, required or error.",
+        "Use patterns, labels or direct annotations in charts in addition to color, and check them with a color-blindness simulator."
+      ],
+      "criteria": [
+        "1.4.1"
+      ]
+    },
+    "14": {
+      "steps": [
+        "Make the pause, stop or hide control for moving, blinking or scrolling content actually stop it, and keep it stopped.",
+        "Make auto-updating content (feeds, tickers) pausable, or let the user control how often it updates.",
+        "Test the control with mouse, keyboard and touch, and check that a screen reader announces its current state."
+      ],
+      "criteria": [
+        "2.2.2"
+      ]
+    },
+    "15": {
+      "steps": [
+        "Check every link against where it actually goes, and fix broken or outdated destinations.",
+        "Rewrite the link text to describe the real destination, including the file type for downloads.",
+        "Review links after course updates, when course materials and pages are often moved or renamed."
+      ],
+      "criteria": [
+        "2.4.4",
+        "2.4.9"
+      ]
+    },
+    "16": {
+      "steps": [
+        "Make each field's visible label and instructions match what the field expects, including the format (for example \"Date of birth (DD.MM.YYYY)\").",
+        "Connect labels to their fields in the code (label for/id, or aria-labelledby) so the name is announced.",
+        "Mark required fields in text, not only with color or an asterisk without explanation."
+      ],
+      "criteria": [
+        "3.3.2"
+      ]
+    },
+    "17": {
+      "steps": [
+        "Show a success message only after the action has really completed, such as when a test submission is saved on the server.",
+        "For submissions that matter (tests, assignments, payments, personal data), let users review and confirm before submitting, or undo afterwards.",
+        "Check input for errors and let the user correct them before final submission.",
+        "Do not ask for the same information twice in one process; fill it in automatically or let the user select it."
+      ],
+      "criteria": [
+        "3.3.4",
+        "3.3.6",
+        "3.3.7"
+      ]
+    },
+    "18": {
+      "steps": [
+        "Give each element the role that matches what it does: a link for navigation, a button for actions, a checkbox for on/off choices.",
+        "Prefer native HTML elements over divs or spans with ARIA roles.",
+        "Make a custom control that has a role also support that role's keyboard behavior, for example Enter and Space for buttons.",
+        "Test with a screen reader that the announced role matches what happens."
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    "19": {
+      "steps": [
+        "Mark up headings with heading elements (h1 to h6) in a logical order, not just bold or large text.",
+        "Use real list markup for lists, table markup with header cells for data tables, and fieldset/legend for groups of form fields.",
+        "Connect form labels and instructions to their fields in the code.",
+        "Make the reading order in the code match the meaningful order of the content."
+      ],
+      "criteria": [
+        "1.3.1",
+        "1.3.2"
+      ]
+    },
+    "20": {
+      "steps": [
+        "Do not lock content to portrait or landscape orientation unless a specific orientation is essential.",
+        "Add autocomplete attributes to fields that collect the user's own information (name, email, phone, address).",
+        "Identify page regions with landmarks (header, nav, main, footer) and give icons and controls a clear programmatic purpose."
+      ],
+      "criteria": [
+        "1.3.4",
+        "1.3.5",
+        "1.3.6"
+      ]
+    },
+    "21": {
+      "steps": [
+        "Do not play audio automatically; if audio plays automatically for more than 3 seconds, provide a control to pause or stop it, or to set its volume separately from the system volume.",
+        "Place that control at the start of the page so it can be reached quickly.",
+        "For narration over background music, keep the background at least 20 dB quieter than the speech, or let the user turn it off."
+      ],
+      "criteria": [
+        "1.4.2",
+        "1.4.7"
+      ]
+    },
+    "22": {
+      "steps": [
+        "Use relative units (rem, em, %) and a responsive layout so text can be resized to 200% without content being cut off.",
+        "Make content reflow into one column at 320 CSS pixels wide without horizontal scrolling, except for content such as data tables or maps that needs two dimensions.",
+        "Make sure nothing breaks when users increase line height to 1.5, paragraph spacing to 2, letter spacing to 0.12 and word spacing to 0.16 times the font size.",
+        "For long reading passages, limit line length to about 80 characters and avoid justified text."
+      ],
+      "criteria": [
+        "1.4.4",
+        "1.4.8",
+        "1.4.10",
+        "1.4.12"
+      ]
+    },
+    "23": {
+      "steps": [
+        "Let users dismiss tooltips and pop-ups without moving the pointer or focus, for example with the Escape key.",
+        "Keep pop-up content visible while the pointer is over it, so users can move to it and read it.",
+        "Keep it shown until the user dismisses it, moves away, or it is no longer relevant; do not hide it on a timer.",
+        "Make the same content available on keyboard focus, not only on mouse hover."
+      ],
+      "criteria": [
+        "1.4.13"
+      ]
+    },
+    "24": {
+      "steps": [
+        "Make every interactive element reachable and usable with the keyboard alone (Tab, Shift+Tab, Enter, Space, arrow keys).",
+        "Remove keyboard traps: users must be able to move focus away from any element, including embedded players and pop-ups, or be told how.",
+        "Use native controls, or add tabindex=\"0\" and key handlers to custom ones.",
+        "Test each page, quiz and activity without a mouse."
+      ],
+      "criteria": [
+        "2.1.1",
+        "2.1.2",
+        "2.1.3"
+      ]
+    },
+    "25": {
+      "steps": [
+        "Let users turn off, adjust (to at least 10 times the default), or extend each time limit, such as a timed quiz or session timeout, unless the limit is essential, as in a real-time exam.",
+        "Warn users at least 20 seconds before time runs out and let them extend it with a simple action.",
+        "Preserve the user's work when a session expires, so they can continue after signing in again.",
+        "Tell users at the start about any inactivity timeout that could lose data, and let them postpone non-urgent interruptions such as notifications."
+      ],
+      "criteria": [
+        "2.2.1",
+        "2.2.3",
+        "2.2.4",
+        "2.2.5",
+        "2.2.6"
+      ]
+    },
+    "26": {
+      "steps": [
+        "Give content that moves, blinks or scrolls automatically for more than 5 seconds a visible pause, stop or hide control.",
+        "Give auto-updating content (news, feeds, counters) a pause control or a way to change the update frequency.",
+        "Prefer content that does not start moving automatically, and respect the user's reduced-motion setting."
+      ],
+      "criteria": [
+        "2.2.2"
+      ]
+    },
+    "27": {
+      "steps": [
+        "Remove content that flashes more than three times in any one second, or keep it below the general and red flash thresholds.",
+        "Check videos and animations with a flash-analysis tool before publishing.",
+        "Let users turn off motion animation triggered by interaction, for example by honoring prefers-reduced-motion."
+      ],
+      "criteria": [
+        "2.3.1",
+        "2.3.2",
+        "2.3.3"
+      ]
+    },
+    "28": {
+      "steps": [
+        "Give every page a unique, descriptive title.",
+        "Use clear headings and labels that describe the topic or purpose, and add section headings to long content.",
+        "Add a \"Skip to main content\" link and landmarks so users can bypass repeated blocks.",
+        "Keep focus order logical, offer more than one way to find pages (menu, search, site map), and show where the user is (breadcrumbs, current page in the menu)."
+      ],
+      "criteria": [
+        "2.4.1",
+        "2.4.2",
+        "2.4.3",
+        "2.4.5",
+        "2.4.6",
+        "2.4.8",
+        "2.4.10"
+      ]
+    },
+    "29": {
+      "steps": [
+        "Provide a single-tap or single-click alternative for multi-finger and path-based gestures such as pinch or swipe.",
+        "Provide an alternative to dragging, such as buttons or a menu to move items in a drag-and-drop exercise.",
+        "Make touch targets at least 24 by 24 CSS pixels, or space them so they do not overlap; aim for 44 by 44 pixels."
+      ],
+      "criteria": [
+        "2.5.1",
+        "2.5.5",
+        "2.5.7",
+        "2.5.8"
+      ]
+    },
+    "30": {
+      "steps": [
+        "Trigger actions on release (the up-event), not on press, and let users abort by moving the pointer away, or undo the action.",
+        "Provide a button alternative for any function triggered by shaking or tilting the device, and let users turn motion input off.",
+        "Do not restrict input to one method; let people use touch, mouse, keyboard or other inputs together."
+      ],
+      "criteria": [
+        "2.5.2",
+        "2.5.4",
+        "2.5.6"
+      ]
+    },
+    "31": {
+      "steps": [
+        "Declare the main language of each page with the lang attribute on the html element (for example lang=\"en\" or lang=\"ru\").",
+        "Mark passages in another language with their own lang attribute.",
+        "Check that the declared language matches the actual text, including in exported documents such as PDFs."
+      ],
+      "criteria": [
+        "3.1.1",
+        "3.1.2"
+      ]
+    },
+    "32": {
+      "steps": [
+        "Explain specialized terms, jargon and idioms when first used, or link them to a course glossary.",
+        "Expand abbreviations and acronyms on first use.",
+        "Provide a summary or a simpler version of complex text beyond lower secondary reading level.",
+        "Show how to pronounce words where meaning depends on pronunciation."
+      ],
+      "criteria": [
+        "3.1.3",
+        "3.1.4",
+        "3.1.5",
+        "3.1.6"
+      ]
+    },
+    "33": {
+      "steps": [
+        "Keep navigation menus in the same place and order on every page of the course.",
+        "Name and label controls that do the same thing the same way everywhere (for example always \"Submit\", not \"Send\" on one page).",
+        "Put help options (contact, FAQ, chat) in the same relative place on each page."
+      ],
+      "criteria": [
+        "3.2.3",
+        "3.2.4",
+        "3.2.6"
+      ]
+    },
+    "34": {
+      "steps": [
+        "Give clear instructions and examples of the expected format before the form, not only after an error.",
+        "Identify each error in text, say which field it is in, and move focus to or announce the error message.",
+        "Suggest how to fix the error when possible (for example \"Enter the date as DD.MM.YYYY\").",
+        "Offer context-sensitive help for complex inputs."
+      ],
+      "criteria": [
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.5"
+      ]
+    },
+    "35": {
+      "steps": [
+        "Do not require users to remember, transcribe or solve something (passwords, puzzles, calculations) to sign in unless an alternative is offered.",
+        "Allow password managers and copy-and-paste in login fields.",
+        "Offer alternatives such as email links, passkeys or single sign-on.",
+        "If a CAPTCHA is unavoidable, provide a non-cognitive alternative; at the enhanced level, avoid object-recognition and personal-content tests too."
+      ],
+      "criteria": [
+        "3.3.8",
+        "3.3.9"
+      ]
+    },
+    "36": {
+      "steps": [
+        "Avoid single-key shortcuts (a letter, number or punctuation key alone).",
+        "If they are used, let users turn them off or remap them to include a modifier key such as Ctrl or Alt.",
+        "Or make the shortcut active only while the relevant component has focus."
+      ],
+      "criteria": [
+        "2.1.4"
+      ]
+    },
+    "37": {
+      "steps": [
+        "Make each control's accessible name contain its visible label text, preferably at the start.",
+        "Check that aria-label and aria-labelledby do not replace the visible words with different ones.",
+        "Test with voice control software: saying the visible label should activate the control."
+      ],
+      "criteria": [
+        "2.5.3"
+      ]
+    },
+    "38": {
+      "steps": [
+        "Do not change context (open new windows, submit forms, move focus, reload the page) when an element simply receives focus.",
+        "Do not change context automatically when a user changes a setting or input, unless you warn them first; use a separate Submit or Go button.",
+        "Open new windows only when the user asks, and say so in the link text."
+      ],
+      "criteria": [
+        "3.2.1",
+        "3.2.2",
+        "3.2.5"
+      ]
+    }
+  }
+}

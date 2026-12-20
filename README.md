@@ -36,7 +36,8 @@ kosova-elearning-affordances/
 ├── data/
 │   ├── affordances-en.csv                 # Sheet 1: 4 principles, 13 guidelines, 95 affordances
 │   ├── psychological-field-en.csv         # Sheet 2: 38 groups & Lewin field structures
-│   └── dataset-en.json                    # Combined structured JSON dataset
+│   ├── dataset-en.json                    # Combined structured JSON dataset
+│   └── remediation-steps-en.json          # Site addition: numbered steps per checklist item, from W3C guidance
 └── originals/
     ├── 1331-3418-1-PB.pdf                 # Original Russian paper (Open Education, 2026)
     ├── Affordances_Psychological Field_WCAG 2.2.xlsx  # Original 2-sheet Excel dataset
@@ -55,6 +56,10 @@ The site in `docs/` uses [Jekyll](https://jekyllrb.com/) with the [Just the Docs
 To publish, keep **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `/docs`**.
 
 To update the site after editing a file in `source/` or `data/dataset-en.json`, run `python3 scripts/build_site.py` and commit the changes in `docs/`. To preview locally, run `bundle install && bundle exec jekyll serve` inside `docs/`.
+
+## Remediation Steps (Site Addition)
+
+`data/remediation-steps-en.json` holds numbered remediation steps for each of the 38 checklist items, used by the site's accessibility report tool. They are **not** part of Kosova (2026) or its dataset. The paper's original tool showed numbered steps (Figure 4), but its lookup table was not published, so these were written for this web edition from W3C's [Understanding WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/). The author's own recommendation for each item is the proxy affordance in `data/dataset-en.json`.
 
 ## Additional Translations
 

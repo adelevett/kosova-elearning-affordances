@@ -13,7 +13,7 @@ English translations of research by **Yekaterina A. Kosova** (V.I. Vernadsky Cri
 {: .fs-5 .fw-300 }
 
 [Read the 2026 paper](papers/kosova-2026-psychological-field.html){: .btn .btn-primary .mb-2 .mr-2 }
-[Open the checklist](tools/checklist.html){: .btn .mb-2 }
+[Check a resource](tools/checklist.html){: .btn .mb-2 }
 
 ---
 
@@ -32,7 +32,7 @@ These use the WCAG 2.2 affordance dataset that accompanies the 2026 paper.
 
 - [WCAG 2.2 dataset explorer](tools/dataset.html): filter all 95 testable criteria by level and affordance class.
 - [Psychological field groups](tools/field-groups.html): the 38 affordance groups from Appendix A, with the learner's field before and after remediation.
-- [Accessibility checklist](tools/checklist.html): the 38-item checklist from Appendix B, with live counts and a downloadable report.
+- [Accessibility report tool](tools/checklist.html): the 38-item checklist from Appendix B. It builds the same report as the paper's tool (Figure 4), which you can download or print. Nothing is stored or sent.
 
 ## Data files
 
