@@ -19,7 +19,9 @@
       "S": "Correction of programmatic semantics",
       "V": "Correction of visual layout",
       "f(P→G)": "Psychological force vector directed from subject to goal"
-    }
+    },
+    "checklist_form_url": "https://docs.google.com/forms/d/e/1FAIpQLScsj_fc7FHdcqmfMLYq6gGnUbPZol45JEwi_4a3TwSyugLYHw/viewform?usp=header",
+    "remediation_source": "Step-by-step remediation recommendations and authoritative responsibility assignments (Author, Web developer, Author & Web developer) extracted from Kosova's live WCAG 2.2 Google Form evaluation tool (Reference [23] in Kosova, 2026)."
   },
   "affordances": [
     {
@@ -1271,7 +1273,12 @@
       "field_defect": "Object O (image, button) has no text description, so subject P loses access to its information. A cognitive barrier B arises between P and G: P is unaware of O's existence. The force vector f(P→G) is interrupted. Tension rises. Substitute actions: guessing; skipping; workaround; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Text alternative A is added. Barrier B disappears. Force vector f(P→G) is directed toward goal G. Object O acquires stable positive valence. Tension decreases; the quasi-need is satisfied. Chain: P→A, O→G.",
       "checklist_item": "An image, button, or icon has no text description. A screen reader cannot announce what the element is.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Author & Web developer",
+      "remediation_steps": [
+        "Add a concise text description (up to 250 characters including spaces) to the image using platform tools or programmatically (alt=\"description\").",
+        "If a longer description is needed, place it below the image or in a separate file linked via hyperlink.",
+        "For buttons and icons, add a clear visible text label or an aria-label attribute."
+      ]
     },
     {
       "group_no": 2,
@@ -1291,7 +1298,12 @@
       "field_defect": "Video O contains meaningful visual information but lacks audio description or a text alternative. An informational barrier B forms between P and G: P cannot fully perceive the visual content. Force vector f(P→G) is interrupted. Tension rises. Substitute actions: guessing; seeking a workaround; skipping; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Audio description, captions, and/or transcript A are added. Barrier B disappears. Vector f(P→G) is again directed toward goal G. Object O acquires positive valence. Chain: P→A, O→G.",
       "checklist_item": "A video with important visual information has no audio description or text alternative for blind users.",
-      "responsibility": "Author"
+      "responsibility": "Author",
+      "remediation_steps": [
+        "Add audio description — a spoken narration of visual events synchronized with the video.",
+        "Add a text transcript that fully describes the visual content.",
+        "If the video is instructional, provide a text version of the lesson or detailed lecture notes."
+      ]
     },
     {
       "group_no": 3,
@@ -1312,7 +1324,12 @@
       "field_defect": "Multimedia O contains meaningful auditory information (speech, sounds) but is not accompanied by captions, a transcript, or sign language interpretation. A sensory barrier B arises between P and G: some users cannot perceive the audio content. Vector f(P→G) is interrupted. Tension rises. Substitute actions: guessing; seeking a workaround; skipping; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Captions, transcript, and/or sign language interpretation A are added. Barrier B disappears. Vector f(P→G) returns to a direct trajectory toward goal G. Tension decreases; O acquires positive valence. Chain: P→A, O→G.",
       "checklist_item": "An audio file is not accompanied by captions, a transcript, or sign language interpretation.",
-      "responsibility": "Author"
+      "responsibility": "Author",
+      "remediation_steps": [
+        "Add synchronized captions/subtitles for all meaningful speech and important sounds.",
+        "Provide a complete text transcript of the audio recording.",
+        "For extended audio lectures, add sign language interpretation (a video with a sign language interpreter)."
+      ]
     },
     {
       "group_no": 4,
@@ -1329,7 +1346,12 @@
       "field_defect": "The function of object O is conveyed only through a sensory cue (color, shape, sound) without a text alternative. Barrier B forms between P and G: P cannot determine the purpose of O. Vector f(P→G) is interrupted. The quasi-need is not satisfied. Substitute actions: skipping; guessing; workaround; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Text label A (e.g., caption) is added. Barrier B disappears. Vector f(P→G) points directly toward goal G. Tension decreases. Chain: P→A, O→G.",
       "checklist_item": "An object's function is conveyed solely by a sensory cue (color, shape, sound) without a text label or explanation.",
-      "responsibility": "Author"
+      "responsibility": "Author & Web developer",
+      "remediation_steps": [
+        "Add a text label explaining the object's function.",
+        "Use aria-label or aria-labelledby attributes to programmatically specify the element's purpose.",
+        "Ensure the object's function is understandable from the surrounding text or label, not solely from shape, color, or sound."
+      ]
     },
     {
       "group_no": 5,
@@ -1346,7 +1368,12 @@
       "field_defect": "The function of object O is indicated by color alone without other indicators. Barrier B forms between P and G: P (with color-vision deficiency) does not receive the information. Vector f(P→G) is interrupted. Tension arises. Substitute actions: erroneous actions; guessing; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Alternative cues A (text labels, underlines) are added. Barrier B disappears. Vector f(P→G) becomes linear. Tension decreases. Chain: P→A, O→G.",
       "checklist_item": "Information is conveyed by color alone (e.g., 'click the blue button') — users with color-vision deficiencies cannot perceive it.",
-      "responsibility": "Author"
+      "responsibility": "Author",
+      "remediation_steps": [
+        "Add text labels or explanations alongside color cues.",
+        "Use additional visual indicators (icons, underlines, patterns) in addition to color.",
+        "Avoid instructions like \"click the red button\" — instead write \"click the 'Submit' button\"."
+      ]
     },
     {
       "group_no": 6,
@@ -1365,7 +1392,12 @@
       "field_defect": "Object O has insufficient contrast between text/image and background, so it goes unrecognized and creates barrier B. Force vector f(P→G) hits B. Substitute actions: zooming attempts; skipping; guessing; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Contrast between O and background is improved (content revision C). Barrier B disappears. Vector f(P→G) becomes linear. The field stabilizes and tension decreases. Chain: P→C, O→G.",
       "checklist_item": "Contrast between text/image and background is insufficient — text is difficult or impossible to read.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Author & Web developer",
+      "remediation_steps": [
+        "Check color contrast with a tool (such as WebAIM Contrast Checker) — at least 4.5:1 for normal text and 3:1 for large text.",
+        "Increase contrast by adjusting the text color or background color.",
+        "For non-text elements (icons, borders), maintain a contrast ratio of at least 3:1 against adjacent colors."
+      ]
     },
     {
       "group_no": 7,
@@ -1383,7 +1415,13 @@
       "field_defect": "Object O (e.g., an image containing text) carries semantic information presented as a picture rather than text. Barrier B forms between P and G: a screen reader cannot read the text. Vector f(P→G) is interrupted. A visually impaired learner receives no action information. Substitute actions: guessing; skipping; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Programmatic text A (caption or alt text) is added to the image. Barrier B disappears. Vector f(P→G) becomes continuous; the screen reader reads the text. The field stabilizes and O acquires positive valence. Chain: P→A, O→G.",
       "checklist_item": "Text is presented as an image rather than plain text — a screen reader cannot read it.",
-      "responsibility": "Author"
+      "responsibility": "Author",
+      "remediation_steps": [
+        "Replace images of text with real HTML text.",
+        "If replacement is impossible (for example, a logo), add an alt attribute with the exact same text.",
+        "For long text images (code screenshots, document scans), provide a full text transcript below the image or as a separate file.",
+        "Do not use images to present meaningful blocks of text."
+      ]
     },
     {
       "group_no": 8,
@@ -1403,7 +1441,13 @@
       "field_defect": "The focus indicator for object O is hidden or covered by other elements. Barrier B forms between P and G: P cannot see which element has focus. Vector f(P→G) is interrupted. The learner loses orientation and tension rises. Substitute actions: guessing; repeated attempts; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Layout correction V ensures focus visibility (high-contrast outline without obscuration). Barrier B disappears. Vector f(P→G) is restored. The field becomes predictable and tension decreases. Chain: P→V, O→G.",
       "checklist_item": "The keyboard focus indicator is not visible or is covered by other elements — the user does not know which element they are on.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Provide a visible focus indicator for all interactive elements (high-contrast outline, color change, or underline).",
+        "Do not hide the focus indicator via CSS rules (such as outline: none without a visible alternative).",
+        "Ensure the focus indicator is not obscured by other elements (manage stacking with z-index).",
+        "Make the focus indicator sufficiently high-contrast (at least 2:1 against adjacent areas)."
+      ]
     },
     {
       "group_no": 9,
@@ -1421,7 +1465,13 @@
       "field_defect": "The text of link O does not reveal its destination. A cognitive barrier B forms between P and G: P does not know which region G it will open. Vector f(P→G) is interrupted. Substitute actions: repeated attempts; guessing; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Link text is revised to be descriptive (content revision C). Barrier B disappears. Vector f(P→G) points directly to goal G. The field becomes clear and tension decreases. Chain: P→C, O→G.",
       "checklist_item": "Link text does not reveal its purpose (e.g., 'click here', 'more') — it is unclear where the link leads.",
-      "responsibility": "Author"
+      "responsibility": "Author",
+      "remediation_steps": [
+        "Replace generic link text with descriptive wording that reveals the destination (for example, replace \"Learn more\" with \"Learn more about admission rules\").",
+        "Include the target section name or the core action in the link text.",
+        "If a link opens a file, state the file type and size (for example, \"Download study guide (PDF, 2 MB)\").",
+        "For groups of links, provide contextual text via aria-describedby."
+      ]
     },
     {
       "group_no": 10,
@@ -1440,7 +1490,13 @@
       "field_defect": "Object O lacks semantic attributes required for compatibility with assistive technologies. Barrier B arises between P and G; vector f(P→G) is interrupted. The learner cannot interact with O and tension rises. Substitute actions: repeated attempts; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Programmatic semantics S of object O are restored. Barrier B disappears. Vector f(P→G) is linear and continuous. The field becomes compatible with assistive technologies and tension decreases. Chain: P→S, O→G.",
       "checklist_item": "An object lacks semantic attributes for assistive technology compatibility — assistive tools cannot recognize its name, role, or value and therefore fail to work.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Add proper ARIA attributes (role, aria-label, aria-labelledby, aria-describedby).",
+        "Use standard native HTML elements with built-in semantics.",
+        "For dynamic elements, use aria-live regions to announce status updates.",
+        "Verify that all interactive elements have a programmatically determinable name and role."
+      ]
     },
     {
       "group_no": 11,
@@ -1457,7 +1513,12 @@
       "field_defect": "Decorative image O (without meaning) is perceived by P as meaningful but is actually uninformative. A false barrier B forms between P and G: the field assigns positive valence to O without real value. Tension arises. Substitute actions: inspection; erroneous clicks; wrong selection. Chain: P→B(O)→?G.",
       "field_fixed": "Object O is hidden programmatically via semantic markup S (e.g., empty alt attribute). Barrier B disappears (acquires zero valence). Force vector f(P→G) becomes linear toward goal G. The field is cleared of the false goal and tension decreases. Chain: P→S, O→G.",
       "checklist_item": "A decorative image has a text description read aloud by a screen reader even though the image carries no semantic meaning.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Programmatically hide decorative images from screen readers using an empty alt attribute (alt=\"\"; noted as alt=\"0\" in the original form output) or role=\"presentation\".",
+        "Do not add descriptive text to decorative elements.",
+        "Use CSS backgrounds for purely visual decorative elements instead of the <img> tag."
+      ]
     },
     {
       "group_no": 12,
@@ -1474,7 +1535,13 @@
       "field_defect": "The visual sequence of objects O does not match the logical order. Barrier B forms between P and G: P follows an incorrect order. Vector f(P→G) is interrupted and deflected. Confusion arises. Substitute actions: backtracking; repeated attempts; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Semantic markup S is corrected (proper reading sequence). Barrier B disappears. Vector f(P→G) becomes linear and continuous. The field is ordered and the user navigates sequentially. Chain: P→S, O→G.",
       "checklist_item": "The visual sequence of objects on the page does not match the logical reading order.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Order the HTML markup so that the source order matches the logical reading sequence.",
+        "Use CSS for visual positioning without breaking the DOM reading order.",
+        "For complex layouts, use aria-flowto to indicate the proper reading sequence.",
+        "Avoid using layout tables if they disrupt the logical reading order."
+      ]
     },
     {
       "group_no": 13,
@@ -1491,7 +1558,12 @@
       "field_defect": "Object O's function is defined by color alone (e.g., 'click the blue button'), but the user perceives this color differently (e.g., as purple). Barrier B forms between P and G: P (with color-vision deficiency) performs incorrect actions based on false perceptual stimuli. Vector f(P→G) is interrupted. Tension rises. Substitute actions: erroneous actions; guessing; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Alternative cues A other than color are added (e.g., 'click the Start button'). Barrier B disappears. Vector f(P→G) becomes linear. Tension decreases. Chain: P→A, O→G.",
       "checklist_item": "Information is conveyed by color alone, and the user perceives that color differently due to color-vision deficiency — the instruction is misleading.",
-      "responsibility": "Author"
+      "responsibility": "Author",
+      "remediation_steps": [
+        "Completely eliminate color as the sole means of conveying information.",
+        "Add text alternatives — labels, icons, or patterns.",
+        "When color indicates status, add a text explanation next to the element (for example, pair red with the word \"error\")."
+      ]
     },
     {
       "group_no": 14,
@@ -1508,7 +1580,13 @@
       "field_defect": "Object O includes a button to stop or hide animation, but the feature does not work. Barrier B forms between P and G: P expects the motion to stop, yet nothing happens. Vector f(P→G) is interrupted. Substitute actions: workaround attempts; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Working pause/stop/hide functionality is added (content revision C). Barrier B disappears. Vector f(P→G) is continuous. P regains control over content. Chain: P→C, O→G.",
       "checklist_item": "A button to stop or hide animation exists, but it does not work — the user clicks it and nothing happens.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Verify that the stop/hide control actually performs its intended function.",
+        "Fix the JavaScript event handler.",
+        "Add visual feedback when activated (a visible change in button state).",
+        "If the function cannot be implemented technically, remove the non-working control."
+      ]
     },
     {
       "group_no": 15,
@@ -1526,7 +1604,13 @@
       "field_defect": "The text of link O suggests one destination but leads elsewhere. A false barrier B forms between P and G: subject P expects one resource and lands on another. Vector f(P→G) loses direction. Tension rises. Substitute actions: backtracking; repeated attempts; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Link text or destination is corrected (content revision C). Barrier B disappears. Vector f(P→G) points again toward the correct goal. The field becomes consistent. Chain: P→C, O→G.",
       "checklist_item": "Link text implies one destination, but the link leads somewhere else.",
-      "responsibility": "Author"
+      "responsibility": "Author",
+      "remediation_steps": [
+        "Correct either the link text or its target URL so that they match.",
+        "Audit all links in the resource to verify that link text matches the destination.",
+        "Avoid using identical link text for links pointing to different destinations.",
+        "Add a tooltip on hover or via the title attribute if the visible link text cannot be changed."
+      ]
     },
     {
       "group_no": 16,
@@ -1543,7 +1627,13 @@
       "field_defect": "Label O (e.g., 'Enter name') does not match the required input (e.g., email). Barrier B forms between P and G: the learner enters wrong data. Vector f(P→G) is interrupted. Tension increases due to the error. Substitute actions: repeated attempts; guessing; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Labels and instructions are corrected (semantics S fixed). Barrier B disappears. Vector f(P→G) is linear and directed toward the goal. The user enters valid data. Chain: P→S, O→G.",
       "checklist_item": "An input field label does not match the required content (e.g., it says 'Enter name' while the field expects an email) — the user enters invalid data.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Author & Web developer",
+      "remediation_steps": [
+        "Revise the label or instruction text so it accurately reflects the expected data type.",
+        "Add an input format example (for example, \"ivanov@mail.ru\").",
+        "Use the HTML type attribute to specify the expected input type (email, tel, number).",
+        "Audit all field labels to confirm they match each field's actual purpose."
+      ]
     },
     {
       "group_no": 17,
@@ -1562,7 +1652,13 @@
       "field_defect": "Interface O signals successful completion of an action before it is actually finished. A false barrier B forms between P and G: P mistakenly believes the goal has been reached. Movement along vector f(P→G) stops prematurely. The learner does not reach the goal. Substitute actions: premature termination of action; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Mechanisms for confirming critical actions, checking/correcting data, preserving previously entered information, autofill, and preventing irreversible consequences are added to content C. Barrier B disappears. Vector f(P→G) again points to goal G. The field becomes reliable and tension decreases. Chain: P→C, O→G.",
       "checklist_item": "The interface reports successful completion of an action before it has actually finished — the user leaves the process prematurely without reaching the goal.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Display a success message only after the operation has actually completed (confirmed by the server).",
+        "Add an intermediate progress indicator (progress bar or spinner).",
+        "For critical actions, require explicit confirmation before execution (\"Are you sure?\").",
+        "Provide a way to undo or roll back the action."
+      ]
     },
     {
       "group_no": 18,
@@ -1579,7 +1675,13 @@
       "field_defect": "Object O's programmatically declared role (e.g., role='button') does not match its actual functionality — no click action occurs. Barrier B forms between P and G: P perceives O as interactive, yet no action executes. Vector f(P→G) is interrupted. The learner experiences frustration and contradiction. Substitute actions: repeated attempts; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Programmatic semantics S are corrected (name, role, and value aligned). Barrier B disappears. Vector f(P→G) is linear and directed toward the goal. The field becomes reliable and tension decreases. Chain: P→S, O→G.",
       "checklist_item": "An object's programmatic role does not match its real functionality (e.g., an element has a button role, but pressing it does nothing).",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Align the programmatic role with actual functionality: if an element has role=\"button\", attach a click/activation handler.",
+        "Use native HTML elements (<button>, <input>, <a>) instead of custom elements whenever possible.",
+        "If a custom element must act as a button, add the proper role, tabindex, and keyboard handlers (Enter and Space).",
+        "Update aria-expanded and aria-pressed when state changes so screen readers are informed."
+      ]
     },
     {
       "group_no": 19,
@@ -1597,7 +1699,13 @@
       "field_defect": "The visual structure of object O (headings, fields, lists) is not defined programmatically, and relationships are broken. A semantic barrier B arises between P and G: P cannot recognize hierarchy or relationships. Force vector f(P→G) is interrupted. The learner feels disoriented. Substitute actions: backtracking; repeated attempts; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Semantic markup S is fixed. Barrier B disappears. Vector f(P→G) becomes linear toward goal G. The field is ordered and tension decreases. Chain: P→S, O→G.",
       "checklist_item": "Content structure (headings, fields, lists) is not programmatically defined — a screen reader cannot recognize hierarchy and relationships between elements.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Use proper semantic HTML tags (h1–h6, ul, ol, li, table, form).",
+        "Associate form controls with their labels using <label for=\"...\"> or aria-labelledby.",
+        "For complex structures, add aria-describedby to clarify relationships.",
+        "Verify that headings form a proper hierarchy without skipping levels."
+      ]
     },
     {
       "group_no": 20,
@@ -1616,7 +1724,13 @@
       "field_defect": "Behavior of object O is unpredictable (orientation and purposes are not defined programmatically). Barrier B arises between P and G, blocking vector f(P→G). The learner experiences confusion and extra tension. Substitute actions: repeated attempts; workaround; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Semantics S and behavioral logic of O are updated for predictability. Barrier B disappears. Vector f(P→G) points to goal G without distortion. The field becomes predictable and tension decreases. Chain: P→S, O→G.",
       "checklist_item": "Object behavior is unpredictable — orientation, input purposes, or actions are not programmatically defined, so the user cannot anticipate what will happen.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Support screen orientation programmatically without locking it unnecessarily.",
+        "Add autocomplete attributes to input fields.",
+        "Use aria-controls, aria-expanded, and aria-current to communicate state and control relationships.",
+        "Ensure the purpose of links and buttons is predictable."
+      ]
     },
     {
       "group_no": 21,
@@ -1634,7 +1748,13 @@
       "field_defect": "Object O contains background sound unrelated to the task. A sensory barrier B forms between P and G: noise interferes with perceiving the primary goal. Vector f(P→G) is interrupted. Tension rises. Substitute actions: workaround and stop attempts; ignoring; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Ability to mute or adjust audio is added (content revision C). Barrier B disappears. Vector f(P→G) is restored; P controls the content. Tension decreases. Chain: P→C, O→G.",
       "checklist_item": "The page plays background audio unrelated to the task that cannot be turned off or adjusted.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Add a visible audio control (a speaker icon with a volume slider or mute/unmute button).",
+        "Limit any automatically playing audio to 3 seconds or less.",
+        "If background audio (music or ambient sound) is present, make it adjustable or mutable.",
+        "Keep background audio at least 20 dB quieter than foreground speech content."
+      ]
     },
     {
       "group_no": 22,
@@ -1654,7 +1774,13 @@
       "field_defect": "Object O uses a fixed layout that does not support zooming. A motor-visual barrier B forms between P and G: P cannot view O completely. Vector f(P→G) is interrupted. Substitute actions: zooming attempts; workaround; guessing; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Layout of O becomes adaptive V (supporting zoom and reflow). Barrier B disappears. Vector f(P→G) becomes linear toward the goal. The field gains stability and P reaches G without tension. Chain: P→V, O→G.",
       "checklist_item": "The page has a fixed layout — zooming in or resizing the window causes content to be clipped or become unreadable.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Use relative CSS units (%, em, rem, vw) instead of fixed pixel values (px).",
+        "Support content reflow when zoomed up to 400% without loss of content.",
+        "Configure CSS media queries to adapt across screen sizes.",
+        "Avoid fixed widths on text containers."
+      ]
     },
     {
       "group_no": 23,
@@ -1671,7 +1797,13 @@
       "field_defect": "Content of O (e.g., a menu) appears only on mouse hover and quickly vanishes. A temporal barrier B forms between P and G: P cannot capture the information in time. Vector f(P→G) is interrupted. The learner experiences dissatisfaction. Substitute actions: repeated hovering; guessing; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Tooltips/pop-ups are fixed via layout V — information remains visible persistently or on focus. Barrier B disappears. Vector f(P→G) points to G without interruption. The field becomes predictable and tension decreases. Chain: P→V, O→G.",
       "checklist_item": "Tooltips or menus appear only on mouse hover and vanish quickly — the user does not have time to read them.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Trigger pop-up tooltips and menus on keyboard focus as well as mouse hover.",
+        "Increase display duration (at least 5 seconds) or keep pop-up content visible until explicitly dismissed.",
+        "Allow dismissing pop-up content with the Escape (Esc) key.",
+        "Ensure pop-up content does not disappear when the pointer moves onto the pop-up itself."
+      ]
     },
     {
       "group_no": 24,
@@ -1690,7 +1822,14 @@
       "field_defect": "Object O does not receive keyboard focus (no activation method exists), or focus enters O and cannot leave it. A physical barrier B arises between P and G: P cannot interact with O. Vector f(P→G) is interrupted. Substitute actions: workaround attempts; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Focusability or focus exit for O is added via semantics S. Barrier B disappears. Vector f(P→G) is restored. The field becomes predictable and tension decreases. Chain: P→S, O→G.",
       "checklist_item": "An object cannot receive keyboard focus (cannot be reached with Tab) or keyboard focus gets trapped inside the element without allowing exit.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Verify that all interactive elements can receive keyboard focus via Tab.",
+        "Confirm that users can move focus out of every element using Tab or Shift+Tab.",
+        "For custom interactive elements, add tabindex=\"0\" and keyboard event handlers.",
+        "For modal dialogs, trap focus in a loop inside the dialog and return focus to the trigger upon closing.",
+        "Avoid using positive tabindex values (tabindex > 0)."
+      ]
     },
     {
       "group_no": 25,
@@ -1711,7 +1850,13 @@
       "field_defect": "Object O imposes a time limit that the user cannot pause, extend, or adjust. Barrier B arises between P and G: P fears running out of time. Vector f(P→G) is interrupted and stress rises. Substitute actions: rushing; exit. Chain: P→B(O)→?G.",
       "field_fixed": "The time limit is removed or timing controls are added (content revision C). Barrier B disappears. Vector f(P→G) becomes continuous. Tension decreases and P reaches G without restriction. Chain: P→C, O→G.",
       "checklist_item": "There is a time limit (timer, session timeout) that cannot be paused, extended, or turned off.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Provide controls to pause, extend, or turn off time limits.",
+        "Warn users at least 20 seconds before a timeout expires and allow them to extend the session.",
+        "If a timeout is required for security (authentication), allow re-authentication without losing entered data.",
+        "For quizzes and exams, allow extending the time limit when needed."
+      ]
     },
     {
       "group_no": 26,
@@ -1728,7 +1873,13 @@
       "field_defect": "Object O contains moving or blinking content that cannot be turned off. Barrier B forms between P and G: P cannot control the animation and gets distracted. Vector f(P→G) is interrupted and tension builds. Substitute actions: workaround and stop attempts; ignoring; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Controls (pause/hide) are added to content C. P controls the content and B disappears. Vector f(P→G) is again continuous toward G. The field stabilizes. Chain: P→C, O→G.",
       "checklist_item": "There is automatic movement, blinking, or animation that cannot be stopped or hidden.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Add a pause/stop button for all moving, blinking, or auto-updating content.",
+        "Provide playback controls whenever motion lasts longer than 5 seconds.",
+        "For tickers and carousels, add controls and a way to pause auto-scrolling.",
+        "Respect the CSS prefers-reduced-motion media query to disable animations for motion-sensitive users."
+      ]
     },
     {
       "group_no": 27,
@@ -1747,7 +1898,13 @@
       "field_defect": "Object O contains blinking, flickering, or animated content. A neurological barrier B forms between P and G (risk of seizures and adverse physiological reactions). Vector f(P→G) is interrupted. Substitute actions: workaround and stop attempts; ignoring; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Flashing objects are removed or given controls (pause/hide in content C). Barrier B disappears. Vector f(P→G) becomes continuous. The field becomes safe and tension decreases. Chain: P→C, O→G.",
       "checklist_item": "There is flashing or flickering content that could trigger seizures or adverse physiological reactions.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Ensure no element flashes more than 3 times per second.",
+        "Eliminate flashing completely unless it serves a critical function.",
+        "If flashing is necessary, provide a warning and a pause/stop control.",
+        "Provide a user setting to disable all animations, including flashing."
+      ]
     },
     {
       "group_no": 28,
@@ -1770,7 +1927,14 @@
       "field_defect": "Object O lacks headings, labels, a skip-blocks mechanism, and current location indicators, and navigation order is broken. A spatial barrier B forms between P and G: P does not know where to go. Vector f(P→G) hits B. The learner searches for workarounds and the field becomes chaotic. Substitute actions: seeking workarounds; chaotic movement; repetition; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Semantic markers and navigational landmarks S (headings, informative labels, multiple navigation methods, location indicators) are added. Barrier B disappears. Vector f(P→G) is continuous. The field is ordered and P reaches G. Chain: P→S, O→G.",
       "checklist_item": "Headings, labels, a mechanism to bypass repeated blocks, or a current-location indicator are missing — the user cannot understand the structure or navigate.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Author & Web developer",
+      "remediation_steps": [
+        "Add informative page titles and section headings (<title>, h1–h6).",
+        "Add a \"Skip to main content\" link to bypass repeated blocks.",
+        "Provide multiple navigation mechanisms (menu, search, site map).",
+        "Indicate the user's current location both visually and programmatically (breadcrumbs, aria-current=\"page\").",
+        "Use descriptive labels for all navigation controls."
+      ]
     },
     {
       "group_no": 29,
@@ -1790,7 +1954,13 @@
       "field_defect": "Accessing O requires a complex motor action (gesture, dragging, hitting a tiny target). Barrier B forms between P and G: P cannot overcome it due to physical limitations. Vector f(P→G) is deflected or interrupted. The learner feels frustration. Substitute actions: chaotic actions; repeated attempts; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Alternative interaction method A is provided (simple tap, control buttons, actions without precise gestures or dragging). Barrier B disappears. Vector f(P→G) is linear. Object O acquires positive valence. Chain: P→A, O→G.",
       "checklist_item": "Accessing an object requires a complex motor action (multi-point gesture, dragging, hitting a very small target) — users with physical limitations cannot perform it.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Provide a simple single-pointer alternative (a button instead of a complex gesture, single tap instead of dragging).",
+        "Increase interactive target sizes to at least 44×44 CSS pixels.",
+        "For drag-and-drop interactions, add \"up/down\" buttons or numeric position inputs.",
+        "Ensure all actions can be completed without fine motor precision."
+      ]
     },
     {
       "group_no": 30,
@@ -1809,7 +1979,13 @@
       "field_defect": "Object O responds to accidental movements, pointer release, or requires a single input method. Barrier B arises, undermining control over the action. Vector f(P→G) hits B. The learner becomes overly cautious or avoids interaction. Substitute actions: cautious actions; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Object O supports multiple input methods A and allows safe completion/cancellation of actions. Barrier B disappears. Vector f(P→G) stabilizes. The field becomes controllable and tension decreases. Chain: P→A, O→G.",
       "checklist_item": "An object reacts to accidental motion, pointer release, or requires a single input modality — actions trigger unintentionally.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Allow users to cancel or confirm an action before it executes.",
+        "Avoid motion-only activation (device shaking or tilting) — provide a button alternative.",
+        "Support concurrent input across devices (mouse, keyboard, touch screen).",
+        "Ensure actions are not triggered by accidental touches or pointer release."
+      ]
     },
     {
       "group_no": 31,
@@ -1827,7 +2003,13 @@
       "field_defect": "The language of O is not programmatically defined or is declared incorrectly. A linguistic barrier B forms between P and G: P faces incomprehension because assistive technology produces distorted speech, wrong pronunciation, or incorrect text interpretation. Vector f(P→G) hits barrier B. Substitute actions: repeated attempts; guessing; skipping; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Proper language markup S (lang attribute) is set. Barrier B disappears. Vector f(P→G) is restored and text comprehension is facilitated. Chain: P→S, O→G.",
       "checklist_item": "The page language is not declared or is declared incorrectly — a screen reader mispronounces or misinterprets the text.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Declare the primary page language on the <html> element (e.g., lang=\"ru\" or lang=\"en\").",
+        "Specify the lang attribute on individual elements for passages in a different language.",
+        "Use valid BCP 47 language tags.",
+        "Verify that language attributes are also set on dynamically loaded content."
+      ]
     },
     {
       "group_no": 32,
@@ -1847,7 +2029,13 @@
       "field_defect": "Text O is dense with unfamiliar terms, abbreviations, and acronyms without explanations. A cognitive barrier B forms between P and G: P cannot directly absorb the content. Vector f(P→G) is interrupted. The learner searches for explanations and tension rises. Substitute actions: guessing; skipping; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Explanatory resources (glossary, clarifications, abbreviation expansions, simplified language) are added to content C. Barrier B disappears. Vector f(P→G) is continuous. Tension in the field decreases. Chain: P→C, O→G.",
       "checklist_item": "The text contains unfamiliar terms, abbreviations, or acronyms without explanations or a glossary.",
-      "responsibility": "Author"
+      "responsibility": "Author",
+      "remediation_steps": [
+        "Add a glossary explaining complex terms and abbreviations.",
+        "Spell out abbreviations on first use (for example, \"WCAG (Web Content Accessibility Guidelines)\").",
+        "Use the <abbr> tag with a title attribute to expand abbreviations.",
+        "Link complex terms to definitions or rewrite them in simpler language."
+      ]
     },
     {
       "group_no": 33,
@@ -1866,7 +2054,13 @@
       "field_defect": "Navigation elements O vary stylistically and lack order — identical perceptual cues no longer guarantee identical actions, while identical actions appear in different forms. An organizational barrier B arises: force vector f(P→G) is constantly interrupted by search activity and attention switching. The learner expends energy analyzing a disorganized field and cannot form a stable cognitive map. Substitute actions: repeated attempts; guessing; skipping; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Navigation elements, functions, and help mechanisms maintain consistent structure, labeling, and access methods (corrected semantics S). Barrier B disappears. Vector f(P→G) refocuses on the goal. The field is organized and tension decreases. Chain: P→S, O→G.",
       "checklist_item": "Navigation elements are inconsistent: identical actions are labeled differently and different actions are labeled identically, preventing the user from forming a stable cognitive map.",
-      "responsibility": "Developer"
+      "responsibility": "Author & Web developer",
+      "remediation_steps": [
+        "Keep navigation elements consistent across all pages (same menu order and labels).",
+        "Label identical functions consistently (do not mix \"Find\" and \"Search\").",
+        "Use identical indicators for identical actions on every page.",
+        "Place help mechanisms (search, contact links) in the same relative location across all pages."
+      ]
     },
     {
       "group_no": 34,
@@ -1886,7 +2080,14 @@
       "field_defect": "Form O provides no clear error details, instructions, or hints for correcting and preventing errors. Barrier B forms between P and G: P does not understand how to fix mistakes. Vector f(P→G) is interrupted. The learner is confused and tension rises. Substitute actions: repeated attempts; guessing; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Instructions, semantically linked labels, error identification, and correction suggestions are added to content C. Barrier B disappears. Vector f(P→G) points steadily toward the goal. The field becomes transparent and tension decreases. Chain: P→C, O→G.",
       "checklist_item": "An interactive form fails to provide clear instructions, hints, error messages, or suggestions for fixing errors.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Author & Web developer",
+      "remediation_steps": [
+        "Provide clear instructions before each form field or group of fields.",
+        "When an error occurs, clearly identify which field is invalid and how to fix it via text next to the field.",
+        "Use aria-describedby to link error messages with their corresponding input fields.",
+        "Mark required fields with \"*\" and an explicit \"required field\" note.",
+        "Provide examples of valid input (input masks and expected formats)."
+      ]
     },
     {
       "group_no": 35,
@@ -1904,7 +2105,13 @@
       "field_defect": "Authentication requires complex sensory, cognitive, and motor operations. Barrier B forms between P and G: P cannot overcome the complexity of interface O. Vector f(P→G) is interrupted. The learner experiences tension. Substitute actions: guessing; chaotic actions; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Diverse alternative authentication methods A are added. The learner can choose a method matching their capabilities. Barrier B disappears. Vector f(P→G) is continuous. The field becomes accessible and tension decreases. Chain: P→A, O→G.",
       "checklist_item": "Authentication requires complex cognitive, sensory, or motor tasks (CAPTCHA, password memorization, precise movements) without alternatives.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Offer alternative authentication methods (magic email link, social sign-in, SMS code).",
+        "Replace visual CAPTCHAs with accessible alternatives (audio CAPTCHA, logic question, confirmation button).",
+        "Allow password managers and browser autofill.",
+        "Allow multiple login attempts without immediately locking the account."
+      ]
     },
     {
       "group_no": 36,
@@ -1921,7 +2128,13 @@
       "field_defect": "Object O is controlled by system-defined keyboard shortcuts while standard/user shortcuts fail or behave unexpectedly. Barrier B forms between P and G: P does not know how to control O. Vector f(P→G) is interrupted. Substitute actions: seeking workarounds; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Keyboard shortcuts for object O are remapped to alternatives A. Barrier B disappears. Vector f(P→G) is continuous. The field becomes accessible and tension decreases. Chain: P→A, O→G.",
       "checklist_item": "Keyboard shortcuts for operating an object are non-standard or broken — the user expects one action and gets another.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Do not override shortcuts reserved by browsers or assistive technologies (Ctrl+C, Ctrl+V, Alt+F4, etc.).",
+        "Allow users to remap keyboard shortcuts to custom combinations.",
+        "When custom shortcuts are used, display a list of all available shortcuts in the interface.",
+        "Provide on-screen control buttons as an alternative to keyboard shortcuts."
+      ]
     },
     {
       "group_no": 37,
@@ -1938,7 +2151,13 @@
       "field_defect": "The visible text of O does not match its programmatic name or role. A cognitive barrier B forms between P and G: P receives contradictory information. Vector f(P→G) hits barrier B. Substitute actions: guessing; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Semantics S are aligned so that visible label and internal name match. Barrier B disappears. Vector f(P→G) is linear and matches expectations. The field becomes cognitively uniform. Chain: P→S, O→G.",
       "checklist_item": "An object's visible text does not match its programmatic name or role — the user sees and expects one thing while assistive software reports another.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Match the visible text label with the element's programmatic name (aria-label or aria-labelledby should match the visible text).",
+        "Use the exact text visible to users as the control's accessible name.",
+        "If an internal technical name differs, use aria-labelledby to bind the control to its visible text.",
+        "Avoid using aria-label as a replacement for a visible label."
+      ]
     },
     {
       "group_no": 38,
@@ -1957,7 +2176,13 @@
       "field_defect": "Object O unexpectedly changes context upon interaction (e.g., navigation jump, new window, form submission, page reload). Perceptual cues point to one action while another occurs. Barrier B forms between P and G: action outcome does not match expectations. Vector f(P→G) is interrupted and the learner is confused. Substitute actions: backtracking; repeated attempts; guessing; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Semantic mechanisms S ensure context changes occur only after an explicit user request. Barrier B disappears. Vector f(P→G) maintains its direction. The field becomes predictable and tension is reduced. Chain: P→S, O→G.",
       "checklist_item": "Interacting with an element unexpectedly changes context (opens a new window, submits a form, reloads the page) without warning.",
-      "responsibility": "Developer"
+      "responsibility": "Web developer",
+      "remediation_steps": [
+        "Trigger context changes only upon explicit user action (clicking a button or toggling a control), not on hover or focus.",
+        "Warn users via text or an icon before opening a new window or tab (for example, \"opens in a new tab\").",
+        "Submit forms only when the user activates the \"Submit\" button.",
+        "Avoid automatic page reloads during data entry."
+      ]
     }
   ]
 }
