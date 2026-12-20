@@ -1,24 +1,22 @@
 ---
 layout: default
-title: Accessibility checklist
+title: Accessibility report tool
 parent: Interactive tools
 nav_order: 3
 ---
-<h1>Accessibility checklist</h1>
-<p>The 38-item checklist from Appendix B of Kosova (2026). Tick each problem you find in an electronic educational resource. Nothing you enter leaves your browser; the report downloads as an HTML file.</p>
+<h1>Accessibility report tool</h1>
+<p>A web version of the decision-support tool described in Kosova (2026). Tick each problem you find in an electronic educational resource, using the 38-item checklist from Appendix B, then create a report. For each problem, the report gives the defective affordance class, the WCAG 2.2 guideline and criteria, the recommended remediation (proxy affordance) and who is responsible.</p>
+
+<p class="tool-privacy"><strong>Everything stays in your browser.</strong> Nothing you tick or type is stored or sent anywhere. The original tool emailed the report; here you can download it as an HTML file or print it.</p>
 
 <form class="tool-filters" onsubmit="return false">
-  <label>Resource name
-    <input type="text" id="chk-name" placeholder="e.g. Intro to Data Science course">
+  <label>Resource name (optional)
+    <input type="text" id="chk-name" placeholder="e.g. Web accessibility in e-learning">
   </label>
-  <label>Resource URL
+  <label>Link to the resource (optional)
     <input type="url" id="chk-url" placeholder="https://example.edu/course">
   </label>
 </form>
-<p class="tool-actions">
-  <button type="button" class="btn btn-primary" id="chk-export">Download report</button>
-  <button type="button" class="btn" id="chk-reset">Clear all</button>
-</p>
 
 <div class="tool-stats" aria-live="polite">
   <div><span id="st-total">0</span> of 38 selected</div>
@@ -29,5 +27,18 @@ nav_order: 3
 </div>
 
 <div id="checklist">Loading…</div>
+
+<p class="tool-actions">
+  <button type="button" class="btn btn-primary" id="chk-report">Create report</button>
+  <button type="button" class="btn" id="chk-reset">Clear all</button>
+</p>
+
+<section id="report-area" hidden>
+  <p class="tool-actions">
+    <button type="button" class="btn btn-primary" id="chk-download">Download report (HTML)</button>
+    <button type="button" class="btn" id="chk-print">Print or save as PDF</button>
+  </p>
+  <div id="report" class="tool-report" tabindex="-1"></div>
+</section>
 
 <script src="{{ '/assets/js/tools.js' | relative_url }}" data-dataset="{{ '/assets/data/dataset-en.json' | relative_url }}"></script>

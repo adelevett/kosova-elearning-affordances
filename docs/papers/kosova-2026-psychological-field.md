@@ -148,6 +148,32 @@ Of the 38 groups per type, 13 groups (34.2%) cover a single testable criterion, 
 
 As shown in **Figure 2**, the WCAG 2.2 checklist is primarily geared toward identifying **unsuccessful affordances** (60.9% of all testable criteria), followed by **hidden** (29.9%), **false** (12.6%), and only rarely **phantom** (5.7%). Seventy-nine testable criteria (90.8%) mapped to a single defective affordance class, while eight criteria (9.2%) belonged simultaneously to two classes: hidden and false (5 criteria; 5.7%) and false and unsuccessful (3 criteria; 3.4%). Phantom affordances did not overlap with other classes.
 
+[![Figure 2. Stacked bar chart of the number of WCAG 2.2 testable criteria per guideline in each defective affordance class; the values are listed in the table below](../assets/figures/figure-2.svg)](../assets/figures/figure-2.svg)
+
+*Figure 2. Distribution of WCAG 2.2 guidelines and testable criteria by defective affordance class. Redrawn in English from the dataset; the values match the [original Russian figure](../assets/figures/figure-2-original-ru.png).*
+
+<details markdown="1">
+<summary>Values for Figure 2</summary>
+
+| WCAG 2.2 guideline | Hidden | False | Phantom | Unsuccessful | Total |
+|:--|--:|--:|--:|--:|--:|
+| 1.1 Text Alternatives | 1 | 1 | 0 | 0 | 2 |
+| 1.2 Time-based Media | 9 | 0 | 0 | 0 | 9 |
+| 1.3 Adaptable | 1 | 1 | 0 | 5 | 7 |
+| 1.4 Distinguishable | 6 | 1 | 0 | 7 | 14 |
+| 2.1 Keyboard Accessible | 0 | 0 | 1 | 3 | 4 |
+| 2.2 Enough Time | 0 | 1 | 0 | 6 | 7 |
+| 2.3 Seizures and Physical Reactions | 0 | 0 | 0 | 3 | 3 |
+| 2.4 Navigable | 6 | 2 | 0 | 7 | 15 |
+| 2.5 Input Modalities | 0 | 0 | 1 | 7 | 8 |
+| 3.1 Readable | 0 | 0 | 0 | 6 | 6 |
+| 3.2 Predictable | 0 | 0 | 3 | 3 | 6 |
+| 3.3 Input Assistance | 0 | 4 | 0 | 6 | 10 |
+| 4.1 Compatible | 3 | 1 | 0 | 0 | 4 |
+
+</details>
+
+
 ---
 
 ### 2. Structure of the Learner's Psychological Field
@@ -209,6 +235,46 @@ Expert evaluation of e-learning digital accessibility relies on visual, auditory
 To address this gap, a rule-based decision-support web tool was built using **Google Forms** and **Google Apps Script** connected through a shared **Google Sheets** database [23]. The user form presents the **38-item checklist** (**Appendix B**, `source/appendix-b-en.md`), grouped by the four defective affordance classes: hidden (10 items), false (8 items), unsuccessful (17 items), and phantom (3 items). Each item is phrased as a concrete, observable accessibility issue understandable by evaluators without deep technical WCAG expertise—for example: *"Text is presented as an image rather than plain text — a screen reader cannot read it"* (violating WCAG 2.2 criteria **1.4.5** and **1.4.9**; hidden affordance).
 
 After form submission, the Apps Script reads the selected items, maps them against the lookup table, retrieves the defective affordance class, corresponding WCAG 2.2 guidelines and testable criteria, concrete proxy-affordance remediation recommendations, and the area of responsibility (*author*, *web developer*, or *joint work*), and emails a structured **HTML report** attachment alongside a summary breakdown in the email body (**Figure 4**).
+
+[![Figure 4. Sample report from the accessibility checking tool, in Russian; an English version follows below the image](../assets/figures/figure-4-original-ru.png)](../assets/figures/figure-4-original-ru.png)
+
+*Figure 4. Report on checking the accessibility of an electronic educational resource (original in Russian).*
+
+<details markdown="1">
+<summary>English text of Figure 4</summary>
+
+**Accessibility check report**
+
+**Resource name:** Web accessibility in e-learning  
+**Resource link:** stepik.org/course/64025
+
+**Generation date:** 06.08.2026, 13:58:15  
+**Total violations found:** 1  
+**Breakdown by responsibility:** Author: 1
+
+**HIDDEN AFFORDANCES (1 violation)**
+
+**Text is presented as an image rather than plain text — a screen reader cannot read it.**
+
+**WCAG 2.2 guideline:** 1.4 Distinguishable  
+**WCAG 2.2 testable criteria:** 1.4.5 Images of Text; 1.4.9 Images of Text (No Exception)
+
+**Recommendations (proxy affordances):**
+
+1. Replace images of text with real HTML text.
+2. If replacement is not possible (for example, a logo), add an alt attribute with the same text.
+3. For long text images (code screenshots, document scans), add a full text transcription below the image or as a separate file.
+4. Do not use images to present meaningful blocks of text.
+
+**Responsible:** Author
+
+*Recommendations are based on the WCAG 2.2 standard.*
+
+</details>
+
+{: .note }
+You can use a web version of this tool on this site: the [accessibility report tool](../tools/checklist.html) builds the same report in your browser.
+
 
 Key advantages over existing tools: tailored to educators; organizes violations by defective affordance class; provides concrete, actionable remediation steps; automatically assigns responsibility; requires no registration, login, or fee; and stores no personal data.
 

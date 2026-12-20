@@ -185,3 +185,65 @@
   font-size: 0.8rem;
   color: $grey-dk-100;
 }
+
+// Accessibility report tool: on-page report and printing.
+.tool-privacy {
+  padding: 0.75rem 1rem;
+  background: rgba($green-000, 0.08);
+  border-left: 4px solid $green-200;
+  border-radius: $border-radius;
+}
+
+.tool-report {
+  margin-top: 1rem;
+  padding: 1rem;
+  overflow-wrap: anywhere;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+
+  &:focus { outline: none; }
+
+  .rep-title { margin-top: 0; }
+  .rep-box {
+    margin-bottom: 1rem;
+    padding: 0.25rem 1rem;
+    background: $grey-lt-000;
+    border-radius: $border-radius;
+  }
+  .rep-class {
+    margin-top: 1.5rem;
+    padding-bottom: 0.25rem;
+    border-bottom: 2px solid $grey-dk-200;
+  }
+  .rep-item {
+    margin-bottom: 0.75rem;
+    padding: 0.25rem 1rem;
+    border: 1px solid $border-color;
+    border-radius: $border-radius;
+  }
+  .rep-issue { font-weight: 700; }
+  .rep-muted {
+    font-size: 0.875rem;
+    color: $grey-dk-100;
+  }
+}
+
+@media print {
+  body.print-report .side-bar,
+  body.print-report .main-header,
+  body.print-report .breadcrumb-nav,
+  body.print-report .search-overlay,
+  body.print-report .main-content footer,
+  body.print-report .main-content main > :not(#report-area),
+  body.print-report #report-area > :not(#report) {
+    display: none !important;
+  }
+  body.print-report .main,
+  body.print-report .main-content-wrap,
+  body.print-report .main-content {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+  body.print-report #report { border: 0; padding: 0; }
+}

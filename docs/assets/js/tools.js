@@ -93,63 +93,96 @@
     render();
   }
 
-  // Checklist (Appendix B)
+  // Accessibility report tool (Appendix B checklist + report, as in Figure 4 of the paper)
+  var CLASSES = ["Hidden", "False", "Unsuccessful", "Phantom"];
+  var RESPONSIBLE = { "Author": "Author", "Developer": "Web developer", "Author / Developer": "Joint work (author and web developer)" };
+  function responsible(r) { return RESPONSIBLE[r] || r; }
+
+  // Report body shared by the on-page preview and the downloaded file.
+  function reportHtml(items, name, url, when) {
+    var byResp = {};
+    items.forEach(function (g) { var r = responsible(g.responsibility); byResp[r] = (byResp[r] || 0) + 1; });
+    var respText = Object.keys(byResp).map(function (r) { return esc(r) + ": " + byResp[r]; }).join("; ") || "none";
+    var link = /^https?:\/\//i.test(url) ? '<a href="' + esc(url) + '">' + esc(url) + "</a>" : esc(url || "Not given");
+    var html = '<h2 class="rep-title">Accessibility check report</h2>' +
+      '<div class="rep-box"><p><strong>Resource name:</strong> ' + esc(name || "Not given") + "</p>" +
+      "<p><strong>Resource link:</strong> " + link + "</p></div>" +
+      '<div class="rep-box"><p><strong>Generation date:</strong> ' + esc(when) + "</p>" +
+      "<p><strong>Total violations found:</strong> " + items.length + "</p>" +
+      "<p><strong>Breakdown by responsibility:</strong> " + respText + "</p></div>";
+    if (!items.length) html += "<p>No accessibility violations were selected.</p>";
+    CLASSES.forEach(function (cls) {
+      var list = items.filter(function (g) { return g.defective_class === cls; });
+      if (!list.length) return;
+      html += '<h3 class="rep-class">' + cls.toUpperCase() + " AFFORDANCES (" + list.length + " violation" + (list.length === 1 ? "" : "s") + ")</h3>";
+      list.forEach(function (g) {
+        html += '<div class="rep-item"><p class="rep-issue">' + g.group_no + ". " + esc(g.checklist_item) + "</p>" +
+          "<p><strong>WCAG 2.2 guideline:</strong> " + esc(g.guideline) + "</p>" +
+          "<p><strong>WCAG 2.2 testable criteria:</strong> " + esc(g.criteria.join("; ")) + "</p>" +
+          "<p><strong>Recommendation (proxy affordance):</strong> " + esc(g.proxy_affordance) +
+          " <span class=\"rep-muted\">(" + esc(g.proxy_class) + ")</span></p>" +
+          "<p><strong>Responsible:</strong> " + esc(responsible(g.responsibility)) + "</p></div>";
+      });
+    });
+    html += '<p class="rep-muted">Recommendations are based on the WCAG 2.2 standard and on Kosova, Y. A. (2026), ' +
+      "<em>Analysis of Digital Accessibility in E-Learning Using the Concepts of Psychological Field and Affordances</em>, " +
+      "Open Education 30(4), 52–69, DOI 10.21686/1818-4243-2026-5-52-69 (CC BY 4.0).</p>";
+    return html;
+  }
+
+  var REPORT_CSS = "body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;color:#0f172a;line-height:1.5}" +
+    ".rep-title{margin-top:0}.rep-box{background:#f1f5f9;border-radius:8px;padding:.25rem 1rem;margin-bottom:1rem}" +
+    ".rep-class{border-bottom:2px solid #334155;padding-bottom:.25rem;margin-top:1.5rem}" +
+    ".rep-item{border:1px solid #cbd5e1;border-radius:8px;padding:.25rem 1rem;margin-bottom:.75rem;background:#f8fafc}" +
+    ".rep-issue{font-weight:700}.rep-muted{color:#475569;font-size:.9em}a{color:#1d4ed8;overflow-wrap:anywhere}";
+
   function initChecklist(data) {
     var box = $("checklist");
-    var classes = ["Hidden", "False", "Unsuccessful", "Phantom"];
     var selected = {};
-    box.innerHTML = classes.map(function (cls) {
+    var current = null;
+    box.innerHTML = CLASSES.map(function (cls) {
       var items = data.groups.filter(function (g) { return g.defective_class === cls; });
-      return '<fieldset class="tool-checks"><legend>' + cls + " affordances (" + items.length + ")</legend>" +
+      return '<fieldset class="tool-checks"><legend>' + cls + " affordances (" + items.length + " items)</legend>" +
         items.map(function (g) {
           return '<label class="tool-check"><input type="checkbox" value="' + g.group_no + '">' +
             "<span><strong>" + g.group_no + ".</strong> " + esc(g.checklist_item) +
-            '<span class="tool-check-meta">WCAG 2.2: ' + esc(g.criteria.join(", ")) +
-            " · Responsibility: " + esc(g.responsibility) + "</span></span></label>";
+            '<span class="tool-check-meta">WCAG 2.2: ' + esc(g.criteria.join(", ")) + "</span></span></label>";
         }).join("") + "</fieldset>";
     }).join("");
 
+    function chosen() { return data.groups.filter(function (g) { return selected[g.group_no]; }); }
     function stats() {
-      var items = data.groups.filter(function (g) { return selected[g.group_no]; });
+      var items = chosen();
       $("st-total").textContent = items.length;
-      classes.forEach(function (c) {
+      CLASSES.forEach(function (c) {
         $("st-" + c).textContent = items.filter(function (g) { return g.defective_class === c; }).length;
       });
-      return items;
     }
     box.addEventListener("change", function (e) {
       if (e.target.type === "checkbox") { selected[Number(e.target.value)] = e.target.checked; stats(); }
     });
     $("chk-reset").addEventListener("click", function () {
-      selected = {};
+      selected = {}; current = null;
       box.querySelectorAll("input[type=checkbox]").forEach(function (cb) { cb.checked = false; });
       $("chk-name").value = ""; $("chk-url").value = "";
+      $("report-area").hidden = true; $("report").innerHTML = "";
       stats();
     });
-    $("chk-export").addEventListener("click", function () {
-      var items = stats();
-      var name = val("chk-name") || "Untitled e-learning resource";
-      var url = val("chk-url") || "Not specified";
-      var now = new Date().toISOString().slice(0, 16).replace("T", " ");
-      var html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">' +
+    $("chk-report").addEventListener("click", function () {
+      current = { name: val("chk-name"), url: val("chk-url"), when: new Date().toLocaleString(), items: chosen() };
+      $("report").innerHTML = reportHtml(current.items, current.name, current.url, current.when);
+      $("report-area").hidden = false;
+      $("report").focus();
+      $("report-area").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    $("chk-download").addEventListener("click", function () {
+      if (!current) return;
+      var doc = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">' +
         '<meta name="viewport" content="width=device-width, initial-scale=1">' +
-        "<title>Accessibility Assessment Report: " + esc(name) + "</title>" +
-        "<style>body{font-family:system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;color:#0f172a;line-height:1.55}" +
-        ".meta{background:#f1f5f9;padding:1rem;border-radius:8px;margin-bottom:1.25rem}" +
-        ".card{border:1px solid #cbd5e1;border-left:5px solid #1d4ed8;border-radius:6px;padding:.9rem 1rem;margin-bottom:.85rem}" +
-        "h1{margin-top:0;color:#1e3a8a}.muted{color:#475569;font-size:.9rem}</style></head><body>" +
-        "<h1>E-Learning Accessibility Assessment Report (WCAG 2.2)</h1>" +
-        '<div class="meta"><strong>Resource:</strong> ' + esc(name) + "<br><strong>URL:</strong> " + esc(url) +
-        "<br><strong>Generated:</strong> " + esc(now) + " UTC<br><strong>Total violations flagged:</strong> " + items.length + " of 38</div>" +
-        (items.length === 0 ? "<p>No accessibility violations were selected.</p>" : items.map(function (g) {
-          return '<div class="card"><strong>#' + g.group_no + ": " + esc(g.defective_class) + " affordance (" + esc(g.guideline) + ")</strong>" +
-            "<p>" + esc(g.checklist_item) + "</p>" +
-            '<p class="muted"><strong>WCAG 2.2 criteria:</strong> ' + esc(g.criteria.join("; ")) +
-            "<br><strong>Recommended remediation (proxy affordance, " + esc(g.proxy_class) + "):</strong> " + esc(g.proxy_affordance) +
-            "<br><strong>Responsibility:</strong> " + esc(g.responsibility) + "</p></div>";
-        }).join("")) +
-        '<p class="muted">Based on Yekaterina A. Kosova (2026), DOI: 10.21686/1818-4243-2026-5-52-69 (CC BY 4.0).</p></body></html>';
-      var blob = new Blob([html], { type: "text/html;charset=utf-8" });
+        "<title>Accessibility check report" + (current.name ? ": " + esc(current.name) : "") + "</title>" +
+        "<style>" + REPORT_CSS + "</style></head><body>" +
+        reportHtml(current.items, current.name, current.url, current.when) + "</body></html>";
+      var blob = new Blob([doc], { type: "text/html;charset=utf-8" });
       var a = document.createElement("a");
       a.href = URL.createObjectURL(blob);
       a.download = "accessibility-report.html";
@@ -157,6 +190,12 @@
       a.click();
       setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
     });
+    $("chk-print").addEventListener("click", function () {
+      document.body.classList.add("print-report");
+      window.print();
+    });
+    window.addEventListener("afterprint", function () { document.body.classList.remove("print-report"); });
+    stats();
   }
 
   if (!datasetUrl) return;
