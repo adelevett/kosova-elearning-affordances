@@ -74,7 +74,7 @@ def main() -> None:
 
     data_dir = DOCS / "assets" / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
-    for name in ("dataset-en.json", "remediation-steps-en.json"):
+    for name in ("dataset-en.json", "checklist-tool-recommendations-en.json"):
         shutil.copyfile(ROOT / "data" / name, data_dir / name)
         print("wrote", (data_dir / name).relative_to(ROOT))
 

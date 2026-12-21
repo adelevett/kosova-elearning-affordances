@@ -37,7 +37,7 @@ kosova-elearning-affordances/
 │   ├── affordances-en.csv                 # Sheet 1: 4 principles, 13 guidelines, 95 affordances
 │   ├── psychological-field-en.csv         # Sheet 2: 38 groups & Lewin field structures
 │   ├── dataset-en.json                    # Combined structured JSON dataset
-│   └── remediation-steps-en.json          # Site addition: numbered steps per checklist item, from W3C guidance
+│   └── checklist-tool-recommendations-en.json  # Author's numbered recommendations per checklist item (EN + RU)
 └── originals/
     ├── 1331-3418-1-PB.pdf                 # Original Russian paper (Open Education, 2026)
     ├── Affordances_Psychological Field_WCAG 2.2.xlsx  # Original 2-sheet Excel dataset
@@ -57,9 +57,9 @@ To publish, keep **Settings → Pages → Build and deployment → Deploy from a
 
 To update the site after editing a file in `source/` or `data/dataset-en.json`, run `python3 scripts/build_site.py` and commit the changes in `docs/`. To preview locally, run `bundle install && bundle exec jekyll serve` inside `docs/`.
 
-## Remediation Steps (Site Addition)
+## Checklist Tool Recommendations
 
-`data/remediation-steps-en.json` holds numbered remediation steps for each of the 38 checklist items, used by the site's accessibility report tool. They are **not** part of Kosova (2026) or its dataset. The paper's original tool showed numbered steps (Figure 4), but its lookup table was not published, so these were written for this web edition from W3C's [Understanding WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/). The author's own recommendation for each item is the proxy affordance in `data/dataset-en.json`.
+`data/checklist-tool-recommendations-en.json` holds the numbered recommendations (proxy affordances) that the author's own accessibility checklist tool gives for each of the 38 checklist items (Kosova Ye.A., *Chek-list otsenki dostupnosti*, Google Forms, 2026; reference [23] of the paper). They were translated from the HTML report the tool produced for a submission with all 38 items selected; `steps_ru` keeps the original Russian. Three items carry an editor's note where a recommendation differs from WCAG 2.2 (decorative images, focus contrast, pop-up content). The `responsibility` values in `data/dataset-en.json` match the same report. The site's accessibility report tool uses both.
 
 ## Additional Translations
 

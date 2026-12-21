@@ -99,7 +99,7 @@
   function responsible(r) { return RESPONSIBLE[r] || r; }
 
   // Report body shared by the on-page preview and the downloaded file.
-  var STEPS = null; // remediation-steps-en.json, loaded alongside the dataset
+  var STEPS = null; // checklist-tool-recommendations-en.json, loaded alongside the dataset
 
   function stepsHtml(g) {
     var s = STEPS && STEPS.groups[String(g.group_no)];
@@ -108,9 +108,11 @@
       var u = STEPS.understanding_urls[c];
       return u ? '<a href="' + esc(u) + '">' + esc(c) + "</a>" : esc(c);
     }).join(", ");
-    return '<p><strong>Remediation steps</strong> <span class="rep-muted">(added for this web edition, based on W3C guidance)</span><strong>:</strong></p>' +
+    var notes = (s.editor_notes || []).map(function (n) { return '<p class="rep-note">' + esc(n) + "</p>"; }).join("");
+    return "<p><strong>Recommendations (proxy affordances):</strong></p>" +
       '<ol class="rep-steps">' + s.steps.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ol>" +
-      '<p class="rep-muted">W3C Understanding WCAG 2.2: ' + links + "</p>";
+      notes +
+      '<p class="rep-muted">Further reading, W3C Understanding WCAG 2.2: ' + links + "</p>";
   }
 
   function reportHtml(items, name, url, when) {
@@ -133,15 +135,15 @@
         html += '<div class="rep-item"><p class="rep-issue">' + g.group_no + ". " + esc(g.checklist_item) + "</p>" +
           "<p><strong>WCAG 2.2 guideline:</strong> " + esc(g.guideline) + "</p>" +
           "<p><strong>WCAG 2.2 testable criteria:</strong> " + esc(g.criteria.join("; ")) + "</p>" +
-          "<p><strong>Recommendation (proxy affordance):</strong> " + esc(g.proxy_affordance) +
-          " <span class=\"rep-muted\">(" + esc(g.proxy_class) + ")</span></p>" +
-          stepsHtml(g) +
+          (STEPS && STEPS.groups[String(g.group_no)] ? stepsHtml(g) :
+            "<p><strong>Recommendation (proxy affordance):</strong> " + esc(g.proxy_affordance) + "</p>") +
+          '<p class="rep-muted">Proxy affordance class: ' + esc(g.proxy_class) + "</p>" +
           "<p><strong>Responsible:</strong> " + esc(responsible(g.responsibility)) + "</p></div>";
       });
     });
     if (STEPS && items.length) {
-      html += '<p class="rep-muted">The proxy affordances come from the dataset of Kosova (2026). The numbered remediation steps are not part of that paper: ' +
-        "they were written for this web edition from W3C, <em>Understanding WCAG 2.2</em> (https://www.w3.org/WAI/WCAG22/Understanding/).</p>";
+      html += '<p class="rep-muted">The numbered recommendations are translated from the report of the author\'s accessibility checklist tool ' +
+        "(Kosova Ye.A., <em>Chek-list otsenki dostupnosti</em>, Google Forms, 2026). Editor's notes are additions by this English web edition.</p>";
     }
     html += '<p class="rep-muted">Recommendations are based on the WCAG 2.2 standard and on Kosova, Y. A. (2026), ' +
       "<em>Analysis of Digital Accessibility in E-Learning Using the Concepts of Psychological Field and Affordances</em>, " +
@@ -153,7 +155,7 @@
     ".rep-title{margin-top:0}.rep-box{background:#f1f5f9;border-radius:8px;padding:.25rem 1rem;margin-bottom:1rem}" +
     ".rep-class{border-bottom:2px solid #334155;padding-bottom:.25rem;margin-top:1.5rem}" +
     ".rep-item{border:1px solid #cbd5e1;border-radius:8px;padding:.25rem 1rem;margin-bottom:.75rem;background:#f8fafc}" +
-    ".rep-issue{font-weight:700}.rep-muted{color:#475569;font-size:.9em}.rep-steps{margin:.25rem 0 .75rem;padding-left:1.5rem}a{color:#1d4ed8;overflow-wrap:anywhere}";
+    ".rep-issue{font-weight:700}.rep-muted{color:#475569;font-size:.9em}.rep-steps{margin:.25rem 0 .75rem;padding-left:1.5rem}.rep-note{border-left:4px solid #b45309;background:#fffbeb;padding:.4rem .75rem;font-size:.9em}a{color:#1d4ed8;overflow-wrap:anywhere}";
 
   function initChecklist(data) {
     var box = $("checklist");

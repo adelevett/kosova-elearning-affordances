@@ -1,0 +1,802 @@
+{
+  "metadata": {
+    "title": "Numbered recommendations (proxy affordances) from the author's accessibility checklist tool",
+    "source": "Kosova Ye.A. Chek-list otsenki dostupnosti [Accessibility assessment checklist]. Google Forms, 2026 (reference [23] of Kosova, 2026). Text taken from the HTML report the tool emailed for a submission with all 38 items selected, generated 21.12.2026.",
+    "translation": "English translation for this repository. steps_ru holds the original Russian text of each recommendation.",
+    "editor_notes": "editor_notes are additions by this repository, not the author's text.",
+    "further_reading": "understanding_urls link each WCAG 2.2 criterion to W3C's Understanding WCAG 2.2 (https://www.w3.org/WAI/WCAG22/Understanding/)."
+  },
+  "understanding_urls": {
+    "1.1.1": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html",
+    "1.2.1": "https://www.w3.org/WAI/WCAG22/Understanding/audio-only-and-video-only-prerecorded.html",
+    "1.2.2": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html",
+    "1.2.3": "https://www.w3.org/WAI/WCAG22/Understanding/audio-description-or-media-alternative-prerecorded.html",
+    "1.2.4": "https://www.w3.org/WAI/WCAG22/Understanding/captions-live.html",
+    "1.2.5": "https://www.w3.org/WAI/WCAG22/Understanding/audio-description-prerecorded.html",
+    "1.2.6": "https://www.w3.org/WAI/WCAG22/Understanding/sign-language-prerecorded.html",
+    "1.2.7": "https://www.w3.org/WAI/WCAG22/Understanding/extended-audio-description-prerecorded.html",
+    "1.2.8": "https://www.w3.org/WAI/WCAG22/Understanding/media-alternative-prerecorded.html",
+    "1.2.9": "https://www.w3.org/WAI/WCAG22/Understanding/audio-only-live.html",
+    "1.3.1": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html",
+    "1.3.2": "https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html",
+    "1.3.3": "https://www.w3.org/WAI/WCAG22/Understanding/sensory-characteristics.html",
+    "1.3.4": "https://www.w3.org/WAI/WCAG22/Understanding/orientation.html",
+    "1.3.5": "https://www.w3.org/WAI/WCAG22/Understanding/identify-input-purpose.html",
+    "1.3.6": "https://www.w3.org/WAI/WCAG22/Understanding/identify-purpose.html",
+    "1.4.1": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+    "1.4.2": "https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html",
+    "1.4.3": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+    "1.4.4": "https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html",
+    "1.4.5": "https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html",
+    "1.4.6": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-enhanced.html",
+    "1.4.7": "https://www.w3.org/WAI/WCAG22/Understanding/low-or-no-background-audio.html",
+    "1.4.8": "https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html",
+    "1.4.9": "https://www.w3.org/WAI/WCAG22/Understanding/images-of-text-no-exception.html",
+    "1.4.10": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+    "1.4.11": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+    "1.4.12": "https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html",
+    "1.4.13": "https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html",
+    "2.1.1": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html",
+    "2.1.2": "https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html",
+    "2.1.3": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard-no-exception.html",
+    "2.1.4": "https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html",
+    "2.2.1": "https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html",
+    "2.2.2": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html",
+    "2.2.3": "https://www.w3.org/WAI/WCAG22/Understanding/no-timing.html",
+    "2.2.4": "https://www.w3.org/WAI/WCAG22/Understanding/interruptions.html",
+    "2.2.5": "https://www.w3.org/WAI/WCAG22/Understanding/re-authenticating.html",
+    "2.2.6": "https://www.w3.org/WAI/WCAG22/Understanding/timeouts.html",
+    "2.3.1": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html",
+    "2.3.2": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes.html",
+    "2.3.3": "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html",
+    "2.4.1": "https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html",
+    "2.4.2": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled.html",
+    "2.4.3": "https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html",
+    "2.4.4": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html",
+    "2.4.5": "https://www.w3.org/WAI/WCAG22/Understanding/multiple-ways.html",
+    "2.4.6": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html",
+    "2.4.7": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html",
+    "2.4.8": "https://www.w3.org/WAI/WCAG22/Understanding/location.html",
+    "2.4.9": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-link-only.html",
+    "2.4.10": "https://www.w3.org/WAI/WCAG22/Understanding/section-headings.html",
+    "2.4.11": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html",
+    "2.4.12": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-enhanced.html",
+    "2.4.13": "https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html",
+    "2.5.1": "https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures.html",
+    "2.5.2": "https://www.w3.org/WAI/WCAG22/Understanding/pointer-cancellation.html",
+    "2.5.3": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html",
+    "2.5.4": "https://www.w3.org/WAI/WCAG22/Understanding/motion-actuation.html",
+    "2.5.5": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-enhanced.html",
+    "2.5.6": "https://www.w3.org/WAI/WCAG22/Understanding/concurrent-input-mechanisms.html",
+    "2.5.7": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html",
+    "2.5.8": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+    "3.1.1": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-page.html",
+    "3.1.2": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html",
+    "3.1.3": "https://www.w3.org/WAI/WCAG22/Understanding/unusual-words.html",
+    "3.1.4": "https://www.w3.org/WAI/WCAG22/Understanding/abbreviations.html",
+    "3.1.5": "https://www.w3.org/WAI/WCAG22/Understanding/reading-level.html",
+    "3.1.6": "https://www.w3.org/WAI/WCAG22/Understanding/pronunciation.html",
+    "3.2.1": "https://www.w3.org/WAI/WCAG22/Understanding/on-focus.html",
+    "3.2.2": "https://www.w3.org/WAI/WCAG22/Understanding/on-input.html",
+    "3.2.3": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-navigation.html",
+    "3.2.4": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-identification.html",
+    "3.2.5": "https://www.w3.org/WAI/WCAG22/Understanding/change-on-request.html",
+    "3.2.6": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-help.html",
+    "3.3.1": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html",
+    "3.3.2": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html",
+    "3.3.3": "https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion.html",
+    "3.3.4": "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html",
+    "3.3.5": "https://www.w3.org/WAI/WCAG22/Understanding/help.html",
+    "3.3.6": "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-all.html",
+    "3.3.7": "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html",
+    "3.3.8": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html",
+    "3.3.9": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-enhanced.html",
+    "4.1.1": "https://www.w3.org/WAI/WCAG22/Understanding/parsing.html",
+    "4.1.2": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html",
+    "4.1.3": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html"
+  },
+  "groups": {
+    "1": {
+      "steps": [
+        "Add a short text description (up to 250 characters including spaces) to the image using the platform's tools or programmatically (the attribute alt=\"description\")",
+        "If a long description is needed, place it below the image or provide it as a separate file reached by a hyperlink",
+        "For buttons and icons, add a clear text label or an aria-label attribute."
+      ],
+      "steps_ru": [
+        "Добавить краткое текстовое описание (до 250 символов с пробелами) к изображению средствами платформы или программно (атрибут alt=\"описание\")",
+        "Если требуется длинное описание, поместить его под изображением или организовать в виде отдельного файла с переходом по гиперссылке",
+        "Для кнопок и иконок добавить понятную текстовую метку или атрибут aria-label."
+      ],
+      "criteria": [
+        "1.1.1"
+      ]
+    },
+    "2": {
+      "steps": [
+        "Add audio description: a spoken description of visual events, synchronized with the video",
+        "Add a text transcript that fully describes the visual content",
+        "If the video is instructional, provide a text version of the lesson or detailed notes."
+      ],
+      "steps_ru": [
+        "Добавить аудиодескрипцию — голосовое описание визуальных событий, синхронизированное с видео",
+        "Добавить текстовую стенограмму, полностью описывающую визуальное содержание",
+        "Если видео обучающее — предоставить текстовую версию урока или подробный конспект."
+      ],
+      "criteria": [
+        "1.2.3",
+        "1.2.5",
+        "1.2.7",
+        "1.2.8"
+      ]
+    },
+    "3": {
+      "steps": [
+        "Add synchronized captions for all meaningful speech and important sounds",
+        "Provide a full transcript of the audio recording",
+        "For long audio lectures, add sign-language interpretation (video with sign-language interpreting)."
+      ],
+      "steps_ru": [
+        "Добавить синхронизированные субтитры для всей значимой речи и важных звуков",
+        "Предоставить полную стенограмму аудиозаписи",
+        "Для длительных аудиолекций добавить перевод на жестовый язык (видео с сурдопереводом)."
+      ],
+      "criteria": [
+        "1.2.1",
+        "1.2.2",
+        "1.2.4",
+        "1.2.6",
+        "1.2.9"
+      ]
+    },
+    "4": {
+      "steps": [
+        "Add a text label explaining the function of the object",
+        "Use the aria-label or aria-labelledby attributes to specify its purpose programmatically",
+        "Ensure that the function of the object is clear from the text context or label, not only from its shape, color or sound."
+      ],
+      "steps_ru": [
+        "Добавить текстовую подпись, поясняющую функцию объекта",
+        "Использовать атрибуты aria-label или aria-labelledby для программного указания назначения",
+        "Обеспечить, чтобы функция объекта была понятна из текстового контекста или подписи, а не только из формы/цвета/звука."
+      ],
+      "criteria": [
+        "1.3.3"
+      ]
+    },
+    "5": {
+      "steps": [
+        "Add text labels or explanations to color signals",
+        "Use additional visual indicators (icons, underlining, patterns) besides color",
+        "Avoid wording such as \"press the red button\"; instead say \"press the Submit button\"."
+      ],
+      "steps_ru": [
+        "Добавить текстовые метки или пояснения к цветовым сигналам",
+        "Использовать дополнительные визуальные индикаторы (значки, подчеркивание, узоры) помимо цвета",
+        "Избегать формулировок типа «нажмите красную кнопку» — вместо этого указывать «нажмите кнопку «Отправить»»."
+      ],
+      "criteria": [
+        "1.4.1"
+      ]
+    },
+    "6": {
+      "steps": [
+        "Check the contrast with tools (WebAIM Contrast Checker): the ratio should be at least 4.5:1 for normal text and 3:1 for large text",
+        "Increase the contrast by changing the text or background color",
+        "For small elements (icons, borders), the contrast should be at least 3:1 with adjacent colors."
+      ],
+      "steps_ru": [
+        "Проверить контраст с помощью инструментов (WebAIM Contrast Checker) — для обычного текста коэффициент не менее 4.5:1, для крупного — 3:1",
+        "Увеличить контраст, изменив цвет текста или фона",
+        "Для некрупных элементов (иконки, рамки) контраст должен быть не менее 3:1 с соседними цветами."
+      ],
+      "criteria": [
+        "1.4.3",
+        "1.4.6",
+        "1.4.11"
+      ]
+    },
+    "7": {
+      "steps": [
+        "Replace images containing text with real HTML text",
+        "If replacement is impossible (for example, a logo), add an alt attribute with the same text",
+        "For long text images (code screenshots, document scans), add a full text transcription below the image or as a separate file",
+        "Do not use images to present meaningful blocks of text."
+      ],
+      "steps_ru": [
+        "Заменить изображения с текстом на настоящий HTML-текст",
+        "Если замена невозможна (например, логотип), добавить атрибут alt с тем же текстом",
+        "Для длинных текстовых изображений (скриншоты кода, сканы документов) добавить полную текстовую расшифровку под изображением или отдельным файлом",
+        "Не использовать изображения для представления значимых текстовых блоков."
+      ],
+      "criteria": [
+        "1.4.5",
+        "1.4.9"
+      ]
+    },
+    "8": {
+      "steps": [
+        "Provide a visual focus indicator for all interactive elements (a contrasting outline, a color change, underlining)",
+        "Do not hide the focus indicator with CSS rules (outline: none without an alternative)",
+        "Make sure that the focus indicator is not covered by other elements (use z-index)",
+        "Make the focus indicator sufficiently contrasting (at least 2:1 with adjacent areas)."
+      ],
+      "steps_ru": [
+        "Обеспечить визуальный индикатор фокуса для всех интерактивных элементов (контрастная рамка, изменение цвета, подчеркивание)",
+        "Не скрывать индикатор фокуса с помощью CSS-правил (outline: none без альтернативы)",
+        "Убедиться, что индикатор фокуса не перекрывается другими элементами (использовать z-index)",
+        "Сделать индикатор фокуса достаточно контрастным (не менее 2:1 с соседними областями)."
+      ],
+      "criteria": [
+        "2.4.7",
+        "2.4.11",
+        "2.4.12",
+        "2.4.13"
+      ],
+      "editor_notes": [
+        "Editor's note: WCAG 2.2 Success Criterion 2.4.13 Focus Appearance (Level AAA) asks for a contrast ratio of at least 3:1 between the focused and unfocused states."
+      ]
+    },
+    "9": {
+      "steps": [
+        "Replace generic wording with descriptive wording that reveals the essence of the link (for example, instead of \"more\", \"more about the admission rules\")",
+        "Include the name of the target section or the essence of the action in the link text",
+        "If the link opens a file, state its type and size (for example, \"download the study guide (PDF, 2 MB)\")",
+        "For groups of links, use contextual text via aria-describedby."
+      ],
+      "steps_ru": [
+        "Заменить общие формулировки на описательные, раскрывающие суть перехода (например, вместо «подробнее» — «подробнее о правилах приема»)",
+        "Включить в текст ссылки имя целевого раздела или суть действия",
+        "Если ссылка открывает файл, указать тип и размер (например, «скачать методичку (PDF, 2 МБ)»)",
+        "Для групп ссылок использовать контекстный текст через aria-describedby."
+      ],
+      "criteria": [
+        "2.4.4",
+        "2.4.9"
+      ]
+    },
+    "10": {
+      "steps": [
+        "Add correct ARIA attributes (role, aria-label, aria-labelledby, aria-describedby)",
+        "Use standard HTML elements with built-in semantics",
+        "For dynamic elements, use aria-live to update the status",
+        "Check that all interactive elements have a programmatically determined name and role."
+      ],
+      "steps_ru": [
+        "Добавить корректные ARIA-атрибуты (role, aria-label, aria-labelledby, aria-describedby)",
+        "Использовать стандартные HTML-элементы с встроенной семантикой",
+        "Для динамических элементов использовать aria-live для обновления статуса",
+        "Проверить, что все интерактивные элементы имеют программно определяемое имя и роль."
+      ],
+      "criteria": [
+        "4.1.1",
+        "4.1.2",
+        "4.1.3"
+      ]
+    },
+    "11": {
+      "steps": [
+        "Programmatically hide the decorative image from screen readers, using the attribute alt=\"0\" or role=\"presentation\"",
+        "Do not add descriptive text to decorative elements",
+        "Use CSS backgrounds for purely visual decorative elements instead of the <img> tag."
+      ],
+      "steps_ru": [
+        "Программно скрыть декоративное изображение от скринридеров, используя атрибут alt=\"0\" или role=\"presentation\"",
+        "Не добавлять описательных текстов к декоративным элементам",
+        "Использовать CSS-фоны для чисто визуальных декоративных элементов вместо тега <img>."
+      ],
+      "criteria": [
+        "1.1.1"
+      ],
+      "editor_notes": [
+        "Editor's note: the standard technique is an empty alt attribute (alt=\"\"). A value of alt=\"0\" is read aloud by screen readers. See W3C technique H67."
+      ]
+    },
+    "12": {
+      "steps": [
+        "Order the HTML code so that the order of elements in the code matches the logical reading sequence",
+        "Use CSS for visual positioning without breaking the order in the DOM",
+        "For complex layouts, use aria-flowto to indicate the correct sequence",
+        "Avoid using tables for layout if this breaks the reading order."
+      ],
+      "steps_ru": [
+        "Упорядочить HTML-код так, чтобы порядок элементов в коде соответствовал логической последовательности чтения",
+        "Использовать CSS для визуального позиционирования, не нарушая порядок в DOM",
+        "Для сложных макетов использовать aria-flowto для указания правильной последовательности",
+        "Избегать использования таблиц для верстки, если это нарушает порядок чтения."
+      ],
+      "criteria": [
+        "1.3.2"
+      ]
+    },
+    "13": {
+      "steps": [
+        "Completely eliminate color as the only means of conveying information",
+        "Add text alternatives: labels, pictograms, patterns",
+        "If color is used to indicate a status, add a text explanation next to the element (for example, supplement plain red with \"error\")."
+      ],
+      "steps_ru": [
+        "Полностью исключить цвет как единственный способ передачи информации",
+        "Добавить текстовые альтернативы — надписи, пиктограммы, узоры",
+        "Если цвет используется для обозначения статуса, добавить текстовое пояснение рядом с элементом (например, просто красный цвет дополнить «ошибка»)."
+      ],
+      "criteria": [
+        "1.4.1"
+      ]
+    },
+    "14": {
+      "steps": [
+        "Check that the stop/hide button actually performs its function",
+        "Fix the JavaScript event handler",
+        "Add visual feedback when pressed (a change in the button's state)",
+        "If the function cannot be implemented technically, remove the non-working control."
+      ],
+      "steps_ru": [
+        "Проверить, что кнопка остановки/скрытия действительно выполняет свою функцию",
+        "Исправить JavaScript-обработчик события",
+        "Добавить визуальную обратную связь при нажатии (изменение состояния кнопки)",
+        "Если функция технически не может быть реализована, удалить неработающий элемент управления."
+      ],
+      "criteria": [
+        "2.2.2"
+      ]
+    },
+    "15": {
+      "steps": [
+        "Correct either the link text or its target URL so that they match each other",
+        "Check all links in the resource for correct correspondence between text and destination",
+        "Avoid links with the same text that lead to different places",
+        "Add a tooltip on hover or in the title attribute if the link text cannot be changed."
+      ],
+      "steps_ru": [
+        "Исправить либо текст ссылки, либо ее целевой URL, чтобы они соответствовали друг другу",
+        "Проверить все ссылки в ресурсе на корректность соответствия текста и назначения",
+        "Избегать ссылок с одинаковым текстом, ведущих в разные места",
+        "Добавить подсказку при наведении или в атрибуте title, если текст ссылки не может быть изменен."
+      ],
+      "criteria": [
+        "2.4.4",
+        "2.4.9"
+      ]
+    },
+    "16": {
+      "steps": [
+        "Correct the text of the label or instruction so that it exactly matches the expected type of data",
+        "Add an example of the input format (for example, \"ivanov@mail.ru\")",
+        "Use the type attribute to specify the input type (email, tel, number)",
+        "Check all field labels for correspondence with their actual purpose."
+      ],
+      "steps_ru": [
+        "Скорректировать текст метки или инструкции так, чтобы она точно соответствовала ожидаемому типу данных",
+        "Добавить пример формата ввода (например, «ivanov@mail.ru»)",
+        "Использовать атрибут type для указания типа ввода (email, tel, number)",
+        "Проверить все метки полей на соответствие реальному назначению."
+      ],
+      "criteria": [
+        "3.3.2"
+      ]
+    },
+    "17": {
+      "steps": [
+        "Show the success message only after the operation has actually completed (confirmation from the server)",
+        "Add an intermediate progress indicator (progress bar, spinner)",
+        "For critical actions, add a confirmation before execution (\"Are you sure?\")",
+        "Provide the ability to cancel or roll back the action."
+      ],
+      "steps_ru": [
+        "Показывать сообщение об успехе только после фактического завершения операции (подтверждение от сервера)",
+        "Добавить промежуточный индикатор выполнения (прогресс-бар, спиннер)",
+        "Для критических действий добавить подтверждение перед выполнением («Вы уверены?»)",
+        "Обеспечить возможность отмены или отката действия."
+      ],
+      "criteria": [
+        "3.3.4",
+        "3.3.6",
+        "3.3.7"
+      ]
+    },
+    "18": {
+      "steps": [
+        "Align the programmatic role with the actual functionality: if the role is button, add a click handler",
+        "Use native HTML elements (button, input, a) rather than custom ones where possible",
+        "If a custom element must be a button, add the correct role, tabindex, and keyboard handlers (Enter, Space)",
+        "Update aria-expanded and aria-pressed when the state changes, to inform screen readers."
+      ],
+      "steps_ru": [
+        "Согласовать программную роль с фактической функциональностью: если роль button — добавить обработчик нажатия",
+        "Использовать нативные HTML-элементы (button, input, a), а не пользовательские, если возможно",
+        "Если пользовательский элемент должен быть кнопкой, добавить правильный role, tabindex, обработчики клавиатуры (Enter, Space)",
+        "Обновить aria-expanded, aria-pressed при изменении состояния для информирования скринридеров."
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    "19": {
+      "steps": [
+        "Use correct semantic tags (h1–h6, ul, ol, li, table, form)",
+        "Associate form fields with their labels via label for=\"...\" or aria-labelledby",
+        "For complex structures, add aria-describedby to explain the relationships",
+        "Check that headings form a correct hierarchy (do not skip levels)."
+      ],
+      "steps_ru": [
+        "Использовать корректные семантические теги (h1–h6, ul, ol, li, table, form)",
+        "Связать поля форм с их подписями через label for=\"...\" или aria-labelledby",
+        "Для сложных структур добавить aria-describedby для пояснения взаимосвязей",
+        "Проверить, что заголовки образуют правильную иерархию (не пропускать уровни)."
+      ],
+      "criteria": [
+        "1.3.1",
+        "1.3.2"
+      ]
+    },
+    "20": {
+      "steps": [
+        "Define screen orientation programmatically, without locking it unless necessary",
+        "Add autocomplete attributes to input fields",
+        "Use aria-controls, aria-expanded and aria-current to indicate the current state and control relationships",
+        "Ensure that the purposes of links and buttons are predictable."
+      ],
+      "steps_ru": [
+        "Программно определить ориентацию экрана, не блокируя ее без необходимости",
+        "Добавить атрибуты autocomplete для полей ввода",
+        "Использовать aria-controls, aria-expanded, aria-current для указания текущего состояния и управления",
+        "Обеспечить предсказуемость целей ссылок и кнопок."
+      ],
+      "criteria": [
+        "1.3.4",
+        "1.3.5",
+        "1.3.6"
+      ]
+    },
+    "21": {
+      "steps": [
+        "Add a prominent sound control (a speaker icon with a slider or an on/off button)",
+        "Automatic playback of sound is allowed only for up to 3 seconds",
+        "If the sound is background sound (music, noise), make it adjustable or able to be turned off",
+        "Set the volume of background sound at least 20 dB lower than the main speech content."
+      ],
+      "steps_ru": [
+        "Добавить заметный элемент управления звуком (иконка динамика с ползунком или кнопкой включения/выключения)",
+        "Автоматическое воспроизведение звука допускается только на время до 3 секунд",
+        "Если звук является фоновым (музыка, шум), сделать его регулируемым или отключаемым",
+        "Установить громкость фонового звука не менее чем на 20 дБ тише основного речевого контента."
+      ],
+      "criteria": [
+        "1.4.2",
+        "1.4.7"
+      ]
+    },
+    "22": {
+      "steps": [
+        "Use relative units of measurement (%, em, rem, vw) instead of fixed ones (px)",
+        "Ensure reflow when zooming up to 400% without loss of content",
+        "Set up media queries to adapt to different screen sizes",
+        "Avoid fixed widths for containers with text."
+      ],
+      "steps_ru": [
+        "Использовать относительные единицы измерения (%, em, rem, vw) вместо фиксированных (px)",
+        "Обеспечить перетекание (reflow) при масштабировании до 400% без потери контента",
+        "Настроить медиа-запросы для адаптации к разным размерам экрана",
+        "Избегать использования фиксированной ширины для контейнеров с текстом."
+      ],
+      "criteria": [
+        "1.4.4",
+        "1.4.8",
+        "1.4.10",
+        "1.4.12"
+      ]
+    },
+    "23": {
+      "steps": [
+        "Make pop-up content appear on (keyboard) focus as well, not only on mouse hover",
+        "Increase the display time (at least 5 seconds) or keep it displayed until explicitly closed",
+        "Add the ability to close pop-up content with the Esc key",
+        "Ensure that the content does not disappear when the pointer hovers over it."
+      ],
+      "steps_ru": [
+        "Сделать так, чтобы всплывающий контент появлялся и при фокусе (с клавиатуры), а не только при наведении мыши",
+        "Увеличить время отображения (не менее 5 секунд) или сделать его постоянным до явного закрытия",
+        "Добавить возможность закрытия всплывающего контента клавишей Esc",
+        "Обеспечить, чтобы контент не исчезал при наведении на него самого."
+      ],
+      "criteria": [
+        "1.4.13"
+      ],
+      "editor_notes": [
+        "Editor's note: WCAG 2.2 Success Criterion 1.4.13 requires such content to stay visible until the user dismisses it, moves the pointer or focus away, or it is no longer valid; a fixed display time alone does not meet it."
+      ]
+    },
+    "24": {
+      "steps": [
+        "Check that all interactive elements receive focus via Tab",
+        "Make sure the user can leave an element using Tab or Shift+Tab",
+        "For custom elements, add tabindex=\"0\" and keyboard event handlers",
+        "For modal windows, keep focus cycling within the window and return it when the window closes",
+        "Avoid using tabindex > 0."
+      ],
+      "steps_ru": [
+        "Проверить, что все интерактивные элементы получают фокус через Tab",
+        "Убедиться, что из элемента можно выйти с помощью Tab или Shift+Tab",
+        "Для пользовательских элементов добавить tabindex=\"0\" и обработчики клавиатурных событий",
+        "Для модальных окон обеспечить цикл фокуса внутри окна с возвратом при закрытии",
+        "Избегать использования tabindex > 0."
+      ],
+      "criteria": [
+        "2.1.1",
+        "2.1.2",
+        "2.1.3"
+      ]
+    },
+    "25": {
+      "steps": [
+        "Add the ability to pause, extend or disable the timer",
+        "Warn the user 20 seconds before time runs out and offer the option to extend it",
+        "If the time limit is required for security (authentication), allow re-login without loss of data",
+        "For tests and exams, allow the time to be extended when necessary."
+      ],
+      "steps_ru": [
+        "Добавить возможность приостановить, продлить или отключить таймер",
+        "Предупредить пользователя за 20 секунд до истечения времени и дать возможность продлить",
+        "Если ограничение времени требуется для безопасности (аутентификация), разрешить повторный вход без потери данных",
+        "Для тестов и экзаменов дать возможность продлить время при необходимости."
+      ],
+      "criteria": [
+        "2.2.1",
+        "2.2.3",
+        "2.2.4",
+        "2.2.5",
+        "2.2.6"
+      ]
+    },
+    "26": {
+      "steps": [
+        "Add a pause/stop button for all moving, blinking or automatically updating content",
+        "If content moves for more than 5 seconds, provide controls",
+        "For tickers and carousels, add controls and the ability to pause auto-scrolling",
+        "Use the CSS prefers-reduced-motion feature to turn off animation for users who are sensitive to motion."
+      ],
+      "steps_ru": [
+        "Добавить кнопку паузы/остановки для всего движущегося, мигающего или автоматически обновляющегося контента",
+        "Если контент движется более 5 секунд, предоставить управление",
+        "Для бегущих строк и каруселей добавить элементы управления и возможность приостановить авто-прокрутку",
+        "Использовать CSS-свойство prefers-reduced-motion для отключения анимации у пользователей, чувствительных к движению."
+      ],
+      "criteria": [
+        "2.2.2"
+      ]
+    },
+    "27": {
+      "steps": [
+        "Make sure that no element flashes more than 3 times per second",
+        "Eliminate flashing completely if it is not a critical function",
+        "If flashing is necessary, add a warning and controls (pause/stop)",
+        "Add a mechanism to turn off all animations, including flashing, through user settings."
+      ],
+      "steps_ru": [
+        "Убедиться, что ни один элемент не мигает чаще 3 раз в секунду",
+        "Полностью устранить мигание, если оно не является критической функцией",
+        "Если мигание необходимо, добавить предупреждение и контроль (пауза/остановка)",
+        "Добавить механизм отключения всех анимаций, включая мигание, через настройки пользователя."
+      ],
+      "criteria": [
+        "2.3.1",
+        "2.3.2",
+        "2.3.3"
+      ]
+    },
+    "28": {
+      "steps": [
+        "Add informative page and section headings (title, h1–h6)",
+        "Add a \"Skip to main content\" link to bypass repeated blocks",
+        "Provide several ways to navigate (menu, search, site map)",
+        "Indicate the user's current location visually and programmatically (breadcrumbs, aria-current=\"page\")",
+        "Use descriptive labels for all navigation elements."
+      ],
+      "steps_ru": [
+        "Добавить информативные заголовки страниц и разделов (title, h1–h6)",
+        "Добавить ссылку «Перейти к основному содержанию» для пропуска повторяющихся блоков",
+        "Предоставить несколько способов навигации (меню, поиск, карта сайта)",
+        "Визуально и программно указывать текущее местоположение пользователя (breadcrumb, aria-current=\"page\")",
+        "Использовать описательные метки для всех элементов навигации."
+      ],
+      "criteria": [
+        "2.4.1",
+        "2.4.2",
+        "2.4.3",
+        "2.4.5",
+        "2.4.6",
+        "2.4.8",
+        "2.4.10"
+      ]
+    },
+    "29": {
+      "steps": [
+        "Provide an alternative way to perform the action (a button instead of a gesture, a single tap instead of dragging)",
+        "Increase the size of interactive targets to at least 44×44 CSS pixels",
+        "For dragging, add \"up/down\" buttons or numeric input of the position",
+        "Ensure that all actions can be performed without precise motor movements."
+      ],
+      "steps_ru": [
+        "Предоставить альтернативный способ действия (кнопка вместо жеста, одиночное касание вместо перетаскивания)",
+        "Увеличить размер интерактивных целей до минимум 44×44 CSS-пикселя",
+        "Для перетаскивания добавить кнопки «вверх/вниз» или числовой ввод позиции",
+        "Обеспечить возможность выполнения всех действий без точных моторных движений."
+      ],
+      "criteria": [
+        "2.5.1",
+        "2.5.5",
+        "2.5.7",
+        "2.5.8"
+      ]
+    },
+    "30": {
+      "steps": [
+        "Provide the ability to cancel or confirm an action before it is performed",
+        "Avoid activation by motion (shaking, rotating the device); add an alternative via a button",
+        "Allow input from different devices (mouse, keyboard, touch screen)",
+        "Make sure that the action is not performed on an accidental touch or button release."
+      ],
+      "steps_ru": [
+        "Обеспечить возможность отмены или подтверждения действия перед его выполнением",
+        "Избегать активации по движению (встряхивание, поворот устройства) — добавить альтернативу через кнопку",
+        "Допускать ввод с разных устройств (мышь, клавиатура, сенсорный экран)",
+        "Убедиться, что действие не выполняется при случайном прикосновении или отпускании кнопки."
+      ],
+      "criteria": [
+        "2.5.2",
+        "2.5.4",
+        "2.5.6"
+      ]
+    },
+    "31": {
+      "steps": [
+        "Specify the main language of the page in the HTML tag (lang=\"ru\" or lang=\"en\")",
+        "For text fragments in another language, set the lang attribute at the element level",
+        "Use correct language codes according to the BCP 47 standard",
+        "Check that the language is also declared for dynamically loaded content."
+      ],
+      "steps_ru": [
+        "Указать основной язык страницы в HTML-теге (lang=\"ru\" или lang=\"en\")",
+        "Для фрагментов текста на другом языке указать атрибут lang на уровне элемента",
+        "Использовать правильные языковые коды согласно стандарту BCP 47",
+        "Проверить, что язык обозначен и для динамически загружаемого контента."
+      ],
+      "criteria": [
+        "3.1.1",
+        "3.1.2"
+      ]
+    },
+    "32": {
+      "steps": [
+        "Add a glossary explaining all difficult terms and abbreviations",
+        "Give the expansion of an abbreviation at its first mention (for example, \"WCAG (Web Content Accessibility Guidelines)\")",
+        "Use the abbr tag with the title attribute for the expansion",
+        "For difficult terms, add links to explanations or use simpler wording."
+      ],
+      "steps_ru": [
+        "Добавить глоссарий с пояснением всех сложных терминов и сокращений",
+        "При первом упоминании аббревиатуры давать ее расшифровку (например, «WCAG (Web Content Accessibility Guidelines)»)",
+        "Использовать тег abbr с атрибутом title для расшифровки",
+        "Для сложных терминов добавить ссылки на пояснения или использовать более простые формулировки."
+      ],
+      "criteria": [
+        "3.1.3",
+        "3.1.4",
+        "3.1.5",
+        "3.1.6"
+      ]
+    },
+    "33": {
+      "steps": [
+        "Ensure uniform navigation elements on all pages of the resource (the same menu order, the same names)",
+        "Name identical functions identically (do not mix \"Find\" and \"Search\")",
+        "Use the same labels for the same actions on all pages",
+        "If a page has help elements (search, contacts), place them in the same location on all pages."
+      ],
+      "steps_ru": [
+        "Обеспечить единообразие навигационных элементов на всех страницах ресурса (одинаковый порядок меню, одинаковые названия)",
+        "Одинаковые функции называть одинаково (не путать «Найти» и «Поиск»)",
+        "На всех страницах использовать одинаковые обозначения для одинаковых действий",
+        "Если на странице есть элементы помощи (поиск, контакты), размещать их в одном месте на всех страницах."
+      ],
+      "criteria": [
+        "3.2.3",
+        "3.2.4",
+        "3.2.6"
+      ]
+    },
+    "34": {
+      "steps": [
+        "Add clear instructions before each field or group of fields",
+        "When there is an error, state explicitly which field is filled in incorrectly and how to correct it (a text message next to the field)",
+        "Use aria-describedby to associate error messages with the field",
+        "For required fields, use the \"*\" symbol with the explanation \"required field\"",
+        "Add examples of correct input (masks, data format)."
+      ],
+      "steps_ru": [
+        "Добавить четкие инструкции перед каждым полем или блоком полей",
+        "При ошибке явно указать, какое поле заполнено неверно и как это исправить (текстовое сообщение рядом с полем)",
+        "Использовать aria-describedby для связки сообщений об ошибке с полем",
+        "Для обязательных полей использовать символ \"*\" и пояснение «обязательное поле»",
+        "Добавить примеры правильного ввода (маски, формат данных)."
+      ],
+      "criteria": [
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.5"
+      ]
+    },
+    "35": {
+      "steps": [
+        "Offer alternative authentication methods (login via an email link, via social networks, via SMS)",
+        "Replace CAPTCHA with alternative methods (audio CAPTCHA, logic puzzle, confirmation button)",
+        "Allow the use of password managers (autofill)",
+        "Allow repeated input attempts without locking the account."
+      ],
+      "steps_ru": [
+        "Предложить альтернативные способы аутентификации (вход по ссылке на email, вход через соцсети, вход по SMS)",
+        "Капчу заменить на альтернативные методы (аудио-капча, логическая задача, кнопка подтверждения)",
+        "Дать возможность использовать менеджеры паролей (автозаполнение)",
+        "Обеспечить возможность многократного ввода без блокировки аккаунта."
+      ],
+      "criteria": [
+        "3.3.8",
+        "3.3.9"
+      ]
+    },
+    "36": {
+      "steps": [
+        "Do not use keys that are already reserved by the browser or assistive technologies (Ctrl+C, Ctrl+V, Alt+F4, etc.)",
+        "Let users reassign keyboard shortcuts to their own",
+        "If a shortcut is used, display a list of all available shortcuts in the interface",
+        "Alternatively, provide control buttons instead of keyboard shortcuts."
+      ],
+      "steps_ru": [
+        "Не использовать клавиши, которые уже зарезервированы браузером или вспомогательными технологиями (Ctrl+C, Ctrl+V, Alt+F4 и др.)",
+        "Дать возможность пользователю переназначать сочетания клавиш на свои",
+        "Если сочетание используется, вывести список всех доступных сочетаний в интерфейсе",
+        "Альтернативно предоставить кнопки управления вместо сочетаний клавиш."
+      ],
+      "criteria": [
+        "2.1.4"
+      ]
+    },
+    "37": {
+      "steps": [
+        "Align the visible text label with the element's programmatic name (aria-label or aria-labelledby must match the visible text)",
+        "For controls, use the same text that the user sees",
+        "If the technical name differs, add aria-labelledby to link it to the visible text",
+        "Avoid using aria-label as a substitute for a visible label."
+      ],
+      "steps_ru": [
+        "Согласовать видимую текстовую метку с программным именем элемента (aria-label или aria-labelledby должны совпадать с видимым текстом)",
+        "Для элементов управления использовать тот же текст, который видит пользователь",
+        "Если техническое имя отличается, добавить aria-labelledby для связки с видимым текстом",
+        "Избегать использования aria-label как заменителя видимой метки."
+      ],
+      "criteria": [
+        "2.5.3"
+      ]
+    },
+    "38": {
+      "steps": [
+        "A change of context should happen only on an explicit user action (pressing a button, selecting a checkbox), not on hover or when focus moves",
+        "When a new window or tab opens, warn the user with text or an icon (for example, \"opens in a new tab\")",
+        "A form should be submitted only when the \"Submit\" button is pressed",
+        "Avoid automatic page reloads during data entry."
+      ],
+      "steps_ru": [
+        "Изменение контекста должно происходить только по явному действию пользователя (нажатие кнопки, выбор чекбокса), а не по наведению или переходу фокуса",
+        "При открытии нового окна или вкладки предупреждать пользователя текстом или иконкой (например, «откроется в новой вкладке»)",
+        "Отправка формы должна происходить только по нажатию кнопки «Отправить»",
+        "Избегать автоматической перезагрузки страницы при вводе данных."
+      ],
+      "criteria": [
+        "3.2.1",
+        "3.2.2",
+        "3.2.5"
+      ]
+    }
+  }
+}

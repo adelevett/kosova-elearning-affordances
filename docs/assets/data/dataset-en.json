@@ -19,7 +19,8 @@
       "S": "Correction of programmatic semantics",
       "V": "Correction of visual layout",
       "f(P→G)": "Psychological force vector directed from subject to goal"
-    }
+    },
+    "responsibility_source": "Responsibility values (Author, Developer, Author / Developer) match the author's accessibility checklist tool (Kosova, 2026, reference [23]), as shown in its report for all 38 items."
   },
   "affordances": [
     {
@@ -1329,7 +1330,7 @@
       "field_defect": "The function of object O is conveyed only through a sensory cue (color, shape, sound) without a text alternative. Barrier B forms between P and G: P cannot determine the purpose of O. Vector f(P→G) is interrupted. The quasi-need is not satisfied. Substitute actions: skipping; guessing; workaround; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Text label A (e.g., caption) is added. Barrier B disappears. Vector f(P→G) points directly toward goal G. Tension decreases. Chain: P→A, O→G.",
       "checklist_item": "An object's function is conveyed solely by a sensory cue (color, shape, sound) without a text label or explanation.",
-      "responsibility": "Author"
+      "responsibility": "Author / Developer"
     },
     {
       "group_no": 5,
@@ -1457,7 +1458,7 @@
       "field_defect": "Decorative image O (without meaning) is perceived by P as meaningful but is actually uninformative. A false barrier B forms between P and G: the field assigns positive valence to O without real value. Tension arises. Substitute actions: inspection; erroneous clicks; wrong selection. Chain: P→B(O)→?G.",
       "field_fixed": "Object O is hidden programmatically via semantic markup S (e.g., empty alt attribute). Barrier B disappears (acquires zero valence). Force vector f(P→G) becomes linear toward goal G. The field is cleared of the false goal and tension decreases. Chain: P→S, O→G.",
       "checklist_item": "A decorative image has a text description read aloud by a screen reader even though the image carries no semantic meaning.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Developer"
     },
     {
       "group_no": 12,
@@ -1597,7 +1598,7 @@
       "field_defect": "The visual structure of object O (headings, fields, lists) is not defined programmatically, and relationships are broken. A semantic barrier B arises between P and G: P cannot recognize hierarchy or relationships. Force vector f(P→G) is interrupted. The learner feels disoriented. Substitute actions: backtracking; repeated attempts; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Semantic markup S is fixed. Barrier B disappears. Vector f(P→G) becomes linear toward goal G. The field is ordered and tension decreases. Chain: P→S, O→G.",
       "checklist_item": "Content structure (headings, fields, lists) is not programmatically defined — a screen reader cannot recognize hierarchy and relationships between elements.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Developer"
     },
     {
       "group_no": 20,
@@ -1634,7 +1635,7 @@
       "field_defect": "Object O contains background sound unrelated to the task. A sensory barrier B forms between P and G: noise interferes with perceiving the primary goal. Vector f(P→G) is interrupted. Tension rises. Substitute actions: workaround and stop attempts; ignoring; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Ability to mute or adjust audio is added (content revision C). Barrier B disappears. Vector f(P→G) is restored; P controls the content. Tension decreases. Chain: P→C, O→G.",
       "checklist_item": "The page plays background audio unrelated to the task that cannot be turned off or adjusted.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Developer"
     },
     {
       "group_no": 22,
@@ -1711,7 +1712,7 @@
       "field_defect": "Object O imposes a time limit that the user cannot pause, extend, or adjust. Barrier B arises between P and G: P fears running out of time. Vector f(P→G) is interrupted and stress rises. Substitute actions: rushing; exit. Chain: P→B(O)→?G.",
       "field_fixed": "The time limit is removed or timing controls are added (content revision C). Barrier B disappears. Vector f(P→G) becomes continuous. Tension decreases and P reaches G without restriction. Chain: P→C, O→G.",
       "checklist_item": "There is a time limit (timer, session timeout) that cannot be paused, extended, or turned off.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Developer"
     },
     {
       "group_no": 26,
@@ -1728,7 +1729,7 @@
       "field_defect": "Object O contains moving or blinking content that cannot be turned off. Barrier B forms between P and G: P cannot control the animation and gets distracted. Vector f(P→G) is interrupted and tension builds. Substitute actions: workaround and stop attempts; ignoring; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Controls (pause/hide) are added to content C. P controls the content and B disappears. Vector f(P→G) is again continuous toward G. The field stabilizes. Chain: P→C, O→G.",
       "checklist_item": "There is automatic movement, blinking, or animation that cannot be stopped or hidden.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Developer"
     },
     {
       "group_no": 27,
@@ -1747,7 +1748,7 @@
       "field_defect": "Object O contains blinking, flickering, or animated content. A neurological barrier B forms between P and G (risk of seizures and adverse physiological reactions). Vector f(P→G) is interrupted. Substitute actions: workaround and stop attempts; ignoring; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Flashing objects are removed or given controls (pause/hide in content C). Barrier B disappears. Vector f(P→G) becomes continuous. The field becomes safe and tension decreases. Chain: P→C, O→G.",
       "checklist_item": "There is flashing or flickering content that could trigger seizures or adverse physiological reactions.",
-      "responsibility": "Author / Developer"
+      "responsibility": "Developer"
     },
     {
       "group_no": 28,
@@ -1866,7 +1867,7 @@
       "field_defect": "Navigation elements O vary stylistically and lack order — identical perceptual cues no longer guarantee identical actions, while identical actions appear in different forms. An organizational barrier B arises: force vector f(P→G) is constantly interrupted by search activity and attention switching. The learner expends energy analyzing a disorganized field and cannot form a stable cognitive map. Substitute actions: repeated attempts; guessing; skipping; exit. Chain: P→B(O)→?G.",
       "field_fixed": "Navigation elements, functions, and help mechanisms maintain consistent structure, labeling, and access methods (corrected semantics S). Barrier B disappears. Vector f(P→G) refocuses on the goal. The field is organized and tension decreases. Chain: P→S, O→G.",
       "checklist_item": "Navigation elements are inconsistent: identical actions are labeled differently and different actions are labeled identically, preventing the user from forming a stable cognitive map.",
-      "responsibility": "Developer"
+      "responsibility": "Author / Developer"
     },
     {
       "group_no": 34,
